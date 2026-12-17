@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Md Elias Hossen</title>
+<meta name="claude:search" content="Academic website of Md Elias Hossen, a mechanical engineer and Ph.D. student at Louisiana Tech University. Covers his nanoparticle-enhanced concrete research, conference papers, robotics work, industrial energy assessments, education and contact details. It opens with a portrait over a drawn concrete micrograph and has a slider that adds nanoparticles to concrete.">
+<meta name="description" content="Md Elias Hossen, mechanical engineer and Ph.D. student at Louisiana Tech University. Nanoparticle-enhanced concrete, robotics and industrial energy assessment.">
+<link rel="icon" href="favicon.png">
+<style>
+@font-face{font-family:Archivo;src:url(archivo.woff2) format('woff2');font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+@font-face{font-family:'Source Serif 4';src:url(source-serif.woff2) format('woff2');font-weight:200 900;font-display:swap}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#171b1d);--ink:light-dark(#14181b,#eceeec);--soft:light-dark(#4a5256,#b3babb);--line:light-dark(#c9cdcb,#3a4144);--stone:light-dark(#c3c6c4,#353b3d);--cobalt:#1238c4;--link:light-dark(#1238c4,#9db4ff);--yellow:#ffc61a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Serif 4",Georgia,serif;overflow-x:clip}
+h1,h2,h3,nav,button,.btn,label,.sans{font-family:Archivo,"Helvetica Neue",Arial,sans-serif}
+h2{font-size:clamp(32px,4.6vw,50px);line-height:1.05;font-weight:760;font-stretch:118%;letter-spacing:-.02em;margin:0 0 20px;text-wrap:balance}
+h3{font-size:20px;line-height:1.25;font-weight:680;margin:0 0 6px}
+p{margin:0 0 16px;max-width:66ch}
+a{color:var(--link);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+.in{max-width:1240px;margin:auto;padding:0 clamp(18px,4vw,44px)}
+section{padding:clamp(60px,8vw,108px) 0}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:8px 18px;border:0;background:var(--cobalt);color:#fff;font-size:16px;font-weight:600;text-decoration:none;cursor:pointer}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--ink);color:var(--bg)}
+nav .in{display:flex;gap:4px 22px;align-items:center;min-height:56px;overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;color:inherit;text-decoration:none;font-size:15px;font-weight:500;padding:11px 0}
+nav a:hover{text-decoration:underline}
+nav a:first-child{font-weight:750;font-stretch:115%;margin-right:auto;padding-right:16px}
+.hero{position:relative;padding:0;background:var(--stone);overflow:hidden}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%}
+.hero .in{position:relative;display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);align-items:end;min-height:min(680px,calc(100svh - 56px))}
+.hero div div{align-self:center;padding:48px 0}
+h1{font-size:clamp(46px,8.2vw,112px);line-height:.92;font-weight:800;font-stretch:125%;letter-spacing:-.035em;margin:0 0 26px}
+.hero p{font-size:clamp(18px,1.7vw,22px);line-height:1.45;max-width:31em;margin-bottom:26px}
+.hero img{display:block;width:118%;height:auto;max-width:none;margin:0 0 -5% -9%;align-self:end}
+@media(max-width:760px){.hero .in{grid-template-columns:minmax(0,1fr);min-height:0}.hero div div{padding:40px 0 8px}.hero img{width:min(100%,400px);margin:0 auto -5%}}
+</style>
+<nav aria-label="Main"><div class="in"><a href="#top">Elias Hossen</a><a href="#research">Research</a><a href="#papers">Papers</a><a href="#machines">Machines</a><a href="#industry">Industry</a><a href="#background">Background</a><a href="#contact">Contact</a></div></nav>
+<header class="hero" id="top">
+  <canvas id="slab" aria-hidden="true"></canvas>
+  <div class="in">
+    <div>
+      <h1>Md Elias Hossen</h1>
+      <p>Mechanical engineer and Ph.D. student at Louisiana Tech University. I study how nanoparticles can make concrete stronger and help it last longer.</p>
+      <a class="btn" href="https://drive.google.com/file/d/18VyaEWbr1M9BihIn3HKJjPMnrpGMRj2i/view?usp=sharing">Read my résumé</a>
+    </div>
+    <img src="portrait.webp" width="900" height="901" alt="Portrait of Md Elias Hossen in a navy suit, striped shirt and burgundy tie, wearing glasses">
+  </div>
+</header>
+
+<style>
+#research{background:var(--cobalt);color:#fff}
+#research .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,72px);align-items:center}
+#research p{color:#e3e9ff}
+#research canvas{display:block;width:100%;aspect-ratio:7/5;background:#b9bcba}
+#research figure{margin:0}
+#research figcaption{font-size:15px;color:#d3dcff;margin-top:10px}
+#research label{display:flex;justify-content:space-between;gap:12px;font-size:16px;font-weight:600;margin-top:18px}
+input[type=range]{appearance:none;-webkit-appearance:none;width:100%;height:44px;margin:0;background:linear-gradient(#8ea3f0,#8ea3f0) center/100% 4px no-repeat;cursor:pointer}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:28px;height:28px;border-radius:50%;background:var(--yellow);border:0}
+input[type=range]::-moz-range-thumb{width:28px;height:28px;border-radius:50%;background:var(--yellow);border:0}
+@media(max-width:860px){#research .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="research"><div class="in">
+  <div>
+    <h2>Concrete, from the inside</h2>
+    <p>Concrete is full of tiny pores, and cracks often start and spread where the cement paste is weakest. My doctoral research asks what happens when nanoparticles go into the mix.</p>
+    <p>I work on cement-based materials at Louisiana Tech, in Micro and Nanoscale Engineering. The aim is concrete with better mechanical strength, durability and service life.</p>
+    <p>In progress since March 2024.</p>
+  </div>
+  <figure>
+    <canvas id="lab" role="img" aria-label="Drawn cross-section of concrete. As nanoparticles are added, pores fill in and the crack gets shorter."></canvas>
+    <label for="dose"><span>Add nanoparticles</span><output id="state" for="dose"></output></label>
+    <input id="dose" type="range" min="0" max="100" value="35">
+    <figcaption>A drawing of the idea, not measured data. Stones are aggregate, dark spots are pores, blue dots are nanoparticles.</figcaption>
+  </figure>
+</div></section>
+
+<style>
+#papers ol{list-style:none;margin:40px 0 0;padding:0}
+#papers li{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(0,7fr) minmax(0,3fr);gap:8px clamp(20px,3vw,48px);padding:30px 0;border-top:2px solid var(--ink)}
+#papers time{font:800 clamp(34px,4.4vw,56px)/.95 Archivo,sans-serif;font-stretch:120%;letter-spacing:-.03em}
+#papers h3{font-size:clamp(20px,2vw,25px)}
+#papers h3 a{color:inherit;text-decoration-thickness:1px}
+#papers h3 a:hover{color:var(--link)}
+#papers li p{margin:0 0 10px}
+.who{color:var(--soft)}.who b{color:var(--ink);font-weight:600}
+#papers aside{font-size:16px;line-height:1.5}
+#papers button{display:block;margin-top:12px;min-height:44px;padding:8px 16px;background:none;border:1.5px solid var(--ink);color:var(--ink);font-size:15px;font-weight:600;cursor:pointer}
+#papers button:hover{background:var(--ink);color:var(--bg)}
+@media(max-width:860px){#papers li{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="papers"><div class="in">
+  <h2>Conference papers</h2>
+  <p>Before concrete, I worked on machines that see: cameras that read plates, cars that brake for people and printers that catch their own defects.</p>
+  <ol id="list"></ol>
+  <p><a href="https://www.researchgate.net/profile/Md-Elias-Hossen/research">All of my work on ResearchGate</a></p>
+</div></section>
+
+<style>
+#machines{background:var(--stone)}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin-top:36px}
+.trio svg{display:block;width:100%;background:var(--bg);touch-action:pan-y;margin-bottom:18px;cursor:ew-resize}
+.trio p{font-size:16px;line-height:1.5}
+.l{stroke:var(--ink);stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.f{stroke:var(--ink);stroke-width:3;fill:var(--bg);stroke-linejoin:round}
+.c{stroke:var(--link);stroke-width:7;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.y{fill:var(--yellow);stroke:#14181b;stroke-width:2.5}
+@media(max-width:860px){.trio{grid-template-columns:minmax(0,1fr)}.trio svg{max-width:460px}}
+</style>
+<section id="machines"><div class="in">
+  <h2>Machines I helped build</h2>
+  <p>In 2023 I was a mechanical engineer in research and development at Robo Tech Valley in Dhaka, Bangladesh. Move across a drawing to work the mechanism.</p>
+  <div class="trio">
+    <div><svg id="hand" viewBox="0 0 360 260" role="img" aria-label="Line drawing of a finger in an exoskeleton linkage that curls"></svg><h3>Vision-guided hand exoskeleton</h3><p>Linkage geometry, finger-joint motion, alignment, stress evaluation and prototype design.</p></div>
+    <div><svg id="arm" viewBox="0 0 360 260" role="img" aria-label="Line drawing of a robotic arm with a gripper that reaches"></svg><h3>Multi-axis robotic arm and gripper</h3><p>Links, brackets, drive components and gripper assembly, plus stiffness and deflection testing.</p></div>
+    <div><svg id="bot" viewBox="0 0 360 260" role="img" aria-label="Line drawing of a wheeled mobile robot that drives"></svg><h3>Autonomous mobile robot</h3><p>Chassis and drivetrain engineering: loads, torque, structural evaluation and prototype testing.</p></div>
+  </div>
+</div></section>
+
+<style>
+#industry{background:var(--yellow);color:#14181b}
+#industry .in{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:28px clamp(28px,5vw,72px)}
+#industry ul{align-self:start;list-style:none;margin:0;padding:0;border-bottom:2px solid #14181b}
+#industry li{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:4px 20px;padding:15px 0;border-top:2px solid #14181b}
+#industry li b{font:680 18px/1.35 Archivo,sans-serif}
+@media(max-width:860px){#industry .in{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){#industry li{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="industry"><div class="in">
+  <div>
+    <h2>Finding wasted energy in factories</h2>
+    <p>As a graduate research assistant at Louisiana Tech’s Industrial Assessment Center, I visit industrial plants, collect operating data and recommend ways to cut energy and material waste.</p>
+    <p>I also serve as assessment lead, coordinating the team, assigning tasks and planning data collection, and as safety lead, making sure everyone knows the site’s safety requirements.</p>
+    <p>March 2024 to present, Ruston, Louisiana.</p>
+  </div>
+  <ul aria-label="What I evaluate">
+    <li><b>Lighting</b><span>Lighting systems and occupancy controls</span></li>
+    <li><b>Leaks</b><span>Compressed air, inert gas and water lines</span></li>
+    <li><b>Buildings</b><span>Openings that let conditioned air escape</span></li>
+    <li><b>Scrap</b><span>Material lost in production</span></li>
+    <li><b>Equipment</b><span>How machines are run, and when they should be off</span></li>
+  </ul>
+</div></section>
+
+<style>
+#background .two{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:48px clamp(32px,6vw,88px);margin-top:36px}
+#background dl{margin:0}
+#background dl div{display:grid;grid-template-columns:8.2em minmax(0,1fr);gap:4px 20px;padding:18px 0;border-top:1px solid var(--line)}
+#background dt{font:600 16px/1.5 Archivo,sans-serif;color:var(--soft)}
+#background dd{margin:0}#background dd p{margin:0}
+#background .sub{font-size:26px;font-stretch:112%;font-weight:720;margin-bottom:16px}
+#background .two>div>p{font-size:16px}
+@media(max-width:860px){#background .two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){#background dl div{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="background"><div class="in">
+  <h2>Background</h2>
+  <div class="two">
+    <div>
+      <h3 class="sub">Education and work</h3>
+      <dl>
+        <div><dt>2024 to now</dt><dd><h3>Ph.D. student, Micro and Nanoscale Engineering</h3><p>Louisiana Tech University, Ruston, Louisiana</p></dd></div>
+        <div><dt>2024 to now</dt><dd><h3>Graduate research assistant</h3><p>Industrial Assessment Center, Louisiana Tech University</p></dd></div>
+        <div><dt>2023 to 2024</dt><dd><h3>Mechanical engineer, research and development</h3><p>Robo Tech Valley, Dhaka, Bangladesh</p></dd></div>
+        <div><dt>2021</dt><dd><h3>Industrial trainee</h3><p>Kodda 150 MW Power Plant, Gazipur, Bangladesh</p></dd></div>
+        <div><dt>2017 to 2022</dt><dd><h3>B.Sc. in Mechanical Engineering</h3><p>Rajshahi University of Engineering &amp; Technology (RUET), Bangladesh</p></dd></div>
+      </dl>
+    </div>
+    <div>
+      <h3 class="sub">Credentials</h3>
+      <dl>
+        <div><dt>EIT</dt><dd><h3>Engineer-in-Training</h3><p>Maryland Department of Labor</p></dd></div>
+        <div><dt>PE exam</dt><dd><h3>Passed, HVAC and Refrigeration</h3><p>NCEES. I am not yet a licensed P.E.</p></dd></div>
+        <div><dt>Data</dt><dd><h3>Google Data Analytics Professional Certificate</h3><p>Completed August 2023</p></dd></div>
+      </dl>
+      <h3 class="sub" style="margin-top:40px">Tools</h3>
+      <p>Autodesk Fusion 360, finite element analysis, Python, SQL, machine learning, deep learning, computer vision, Adobe Illustrator and Microsoft Office.</p>
+    </div>
+  </div>
+</div></section>
+
+<style>
+footer{background:#14181b;color:#eceeec;padding:clamp(60px,8vw,100px) 0 36px}
+footer a{color:#fff}
+footer .big{font:700 clamp(22px,4.4vw,52px)/1.15 Archivo,sans-serif;font-stretch:115%;letter-spacing:-.02em;margin:0 0 14px;max-width:none}
+footer .row{display:flex;flex-wrap:wrap;gap:4px 28px;margin-top:40px;padding-top:20px;border-top:1px solid #4a5256}
+footer .row a{display:inline-flex;align-items:center;min-height:44px;font:500 16px Archivo,sans-serif}
+footer .row span{margin-left:auto;align-self:center}
+</style>
+<footer id="contact"><div class="in">
+  <h2>Let’s work on something</h2>
+  <p>I welcome collaboration on engineering research, advanced materials, mechanical design and industrial energy efficiency.</p>
+  <p class="big"><a href="mailto:meh099@latech.edu">meh099@latech.edu</a></p>
+  <p>or <a href="mailto:eliashossennirob@gmail.com">eliashossennirob@gmail.com</a></p>
+  <div class="row"><a href="https://www.linkedin.com/in/nirobelias/">LinkedIn</a><a href="https://www.researchgate.net/profile/Md-Elias-Hossen">ResearchGate</a><a href="https://github.com/Nirobelias">GitHub</a><a href="https://dev.to/nirobelias">Dev.to</a><span>Ruston, Louisiana</span></div>
+</div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i), RG='https://www.researchgate.net/publication/';
+const papers=[
+ {y:2025,t:'Automatic Real Time Vehicle (Any Type of) Number Plate Recognition',u:RG+'397884848_AUTOMATIC_REAL_TIME_VEHICLE_ANY_TYPE_OF_NUMBER_PLATE_RECOGNITION',
+  a:['Md. Maruf Prodhan','Md. Elias Hossen','Jannatul Tasnim','Shuvendhu Malakar','Md. Rokunuzzaman'],
+  v:'8th International Conference on Mechanical Engineering and Renewable Energy (ICMERE 2025), Chattogram, Bangladesh',
+  d:'Finds and reads number plates on any kind of vehicle, including handwritten Bangla plates, by combining YOLOv5 with a convolutional neural network.'},
+ {y:2024,t:'Sustainable Vehicle Obstacle Detection and Collision Avoidance Machine Learning of Things (MLoT) System',u:RG+'386574083_Sustainable_Vehicle_Obstacle_Detection_and_Collision_Avoidance_Machine_Learning_of_Things_MLoT_System',
+  a:['Matsive Ali','Anik Saha','Md Elias Hossen','Seedahmed S. Mahmoud','Md. Rokunuzzaman','Harun Chowdhury'],
+  v:'5th International Conference on Energy and Power (ICEP 2024)',
+  d:'A low-cost system that spots obstacles and stops the vehicle by itself. The controller responded in about 0.8 seconds on average.'},
+ {y:2022,t:'Integrating Artificial Intelligence and IoT in Automation of a Manufacturing Device',u:RG+'417273188_Integrating_Artificial_Intelligence_and_IoT_in_Automation_of_a_Manufacturing_Device',
+  a:['Ashraful Islam','Kazi Shakhaowat Hossain Mony','Shahajada Mahmudul Hasan','Md. Elias Hossen'],
+  v:'International Conference on Mechanical, Industrial and Materials Engineering (ICMIME 2022), RUET, Rajshahi, Bangladesh',
+  d:'A 3D printer you can watch from anywhere, with a deep neural network that looks for surface defects on printed parts.'}];
+$('list').innerHTML=papers.map((p,i)=>`<li><time>${p.y}</time><div><h3><a href="${p.u}">${p.t}</a></h3><p>${p.d}</p><p class="who">${p.a.map(n=>/Elias/.test(n)?`<b>${n}</b>`:n).join(', ')}</p></div><aside>${p.v}<button type="button" data-i="${i}">Copy citation</button></aside></li>`).join('');
+$('list').addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;const p=papers[b.dataset.i];
+ try{await navigator.clipboard.writeText(`${p.a.join(', ')}. "${p.t}." ${p.v}, ${p.y}.`);b.textContent='Citation copied'}catch{b.textContent='Could not copy'}
+ setTimeout(()=>b.textContent='Copy citation',2000)});
+
+/* Concrete cross-section */
+const rng=s=>()=>{s|=0;s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+function mix(W,H,seed,unit){ // pack stones from large to small, then pores, crack and particles
+ const r=rng(seed),S=[];
+ for(const [R,n] of [[.13,30],[.09,160],[.06,600],[.038,1500],[.022,3000],[.012,5000],[.007,5000]])for(let i=0;i<n;i++){
+  const q=R*unit*(.8+r()*.4),x=r()*W,y=r()*H;
+  if(S.every(s=>(s.x-x)**2+(s.y-y)**2>(s.q+q+unit*.008)**2)){const k=5+(r()*4|0),a0=r()*7;
+   S.push({x,y,q,v:r(),p:Array.from({length:k},(_,j)=>{const a=a0+j/k*6.283+(r()-.5)*.55,m=q*(.84+r()*.2);return[x+Math.cos(a)*m,y+Math.sin(a)*m]})})}}
+ const free=(x,y,g)=>S.every(s=>(s.x-x)**2+(s.y-y)**2>(s.q+g)**2);
+ const P=[];for(let i=0;i<5000&&P.length<150;i++){const x=r()*W,y=r()*H,q=unit*(.004+r()*r()*.011);if(free(x,y,q*.6))P.push({x,y,q})}
+ const C=[[W*.56,-4]];for(let i=0;i<900&&C.at(-1)[1]<H;i++){const[x,y]=C.at(-1),st=unit*.011;let best=null,c=1e9;
+  for(let k=0;k<15;k++){const a=1.5708+(k-7)*.2,nx=x+Math.cos(a)*st,ny=y+Math.sin(a)*st;if(!free(nx,ny,unit*.002))continue;const w=Math.abs(k-7)+r()*3;if(w<c){c=w;best=[nx,ny]}}
+  C.push(best||[x+(r()-.5)*st,y+st])}
+ const N=[];for(let i=0;i<9000&&N.length<1500;i++){let x,y;const m=r();
+  if(m<.3){const p=P[r()*P.length|0],a=r()*6.283,d=p.q*Math.sqrt(r())*1.1;x=p.x+Math.cos(a)*d;y=p.y+Math.sin(a)*d}
+  else if(m<.5){const c=C[r()*C.length|0];x=c[0]+(r()-.5)*unit*.03;y=c[1]+(r()-.5)*unit*.03}else{x=r()*W;y=r()*H}
+  if(free(x,y,1))N.push([x,y,unit*(.0026+r()*.0022)])}
+ return{S,P,C,N,free}}
+const dark=()=>getComputedStyle(document.documentElement).colorScheme==='dark'||(getComputedStyle(document.documentElement).colorScheme!=='light'&&matchMedia('(prefers-color-scheme:dark)').matches);
+function base(W,H,m,unit,dk,contrast){const c=document.createElement('canvas');c.width=W;c.height=H;const g=c.getContext('2d'),r=rng(9);
+ g.fillStyle=dk?'#353b3d':'#bfc2c0';g.fillRect(0,0,W,H);
+ for(let i=0;i<W*H/220;i++){g.fillStyle=r()<.5?'rgba(0,0,0,.05)':'rgba(255,255,255,.07)';const s=1+r()*unit*.004;g.fillRect(r()*W,r()*H,s,s)}
+ g.lineJoin='round';
+ for(const s of m.S){const l=dk?52+(s.v-.5)*26*contrast:200+(s.v-.45)*46*contrast,w=s.v>.7?7:0;
+  g.beginPath();const K=s.p.length;for(let i=0;i<K;i++){const a=s.p[i],n=s.p[(i+1)%K],z=s.p[(i+2)%K],f=.22;
+   if(!i)g.moveTo(a[0]+(n[0]-a[0])*f,a[1]+(n[1]-a[1])*f);
+   g.lineTo(n[0]+(a[0]-n[0])*f,n[1]+(a[1]-n[1])*f);g.quadraticCurveTo(n[0],n[1],n[0]+(z[0]-n[0])*f,n[1]+(z[1]-n[1])*f)}g.closePath();
+  g.fillStyle=`rgb(${l+w},${l+2},${l-w})`;g.fill();g.save();g.clip();
+  for(let i=0;i<s.q*s.q*.03;i++){g.fillStyle=r()<.5?'rgba(0,0,0,.09)':'rgba(255,255,255,.16)';g.beginPath();g.arc(s.x+(r()*2-1)*s.q,s.y+(r()*2-1)*s.q,unit*(.001+r()*.003),0,7);g.fill()}
+  g.restore();g.strokeStyle=dk?'rgba(0,0,0,.35)':'rgba(60,68,70,.22)';g.lineWidth=unit*.002;g.stroke()}
+ return c}
+const dot=(g,x,y,q,f)=>{g.fillStyle=f;g.beginPath();g.arc(x,y,q,0,7);g.fill()};
+
+const slab=$('slab'),lab=$('lab'),dose=$('dose');let L=null;
+function drawSlab(){const d=Math.min(devicePixelRatio||1,2),W=slab.clientWidth*d|0,H=slab.clientHeight*d|0;if(!W)return;const u=Math.max(700*d,Math.min(W,H)*1.15),dk=dark(),m=mix(W,H,21,u);
+ slab.width=W;slab.height=H;const g=slab.getContext('2d');g.drawImage(base(W,H,m,u,dk,.62),0,0);
+ const wide=slab.clientWidth>760,r=rng(4),A=wide?W*.5:0,q=u*.0019;
+ for(const p of m.P)if(wide?p.x>A:p.y>H*.45)dot(g,p.x,p.y,p.q,dk?'#14181b':'#6b7274');
+ for(let i=0;i<4200;i++){const x=A+(W-A)*r(),y=(wide?0:H*.45)+r()*H;if(r()<(x-A)/(W*.16)+(wide?0:1)&&m.free(x,y,q))dot(g,x,y,q*(.75+r()*.7),dk?'#8ea6ff':'#1238c4')}}
+function buildLab(){const W=1120,H=800;const m=mix(W,H,5,H);lab.width=W;lab.height=H;L={m,b:base(W,H,m,H,false,1)};drawLab()}
+function drawLab(){const g=lab.getContext('2d'),t=dose.value/100,{m,b}=L;g.drawImage(b,0,0);
+ for(const p of m.P)dot(g,p.x,p.y,p.q*(1.25-.8*t),'#23292c');
+ const n=Math.round(m.C.length*(1-.72*t));g.strokeStyle='#14181b';g.lineCap=g.lineJoin='round';
+ for(let i=1;i<n;i++){g.lineWidth=1.5+6.5*(1-i/n)*(1-.45*t);g.beginPath();g.moveTo(...m.C[i-1]);g.lineTo(...m.C[i]);g.stroke()}
+ const k=Math.round(m.N.length*t);for(let i=0;i<k;i++)dot(g,m.N[i][0],m.N[i][1],m.N[i][2]*1.25,'#1238c4');
+ $('state').textContent=t<.02?'None':t<.4?'A little':t<.75?'More':'A lot'}
+dose.addEventListener('input',drawLab);buildLab();
+let w0=0;const ro=new ResizeObserver(()=>{if(Math.abs(slab.clientWidth-w0)>2){w0=slab.clientWidth;drawSlab()}});ro.observe(slab);
+matchMedia('(prefers-color-scheme:dark)').addEventListener('change',drawSlab);
+new MutationObserver(drawSlab).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+
+/* Mechanisms: t runs 0 to 1 as the pointer crosses */
+const line=(c,p)=>`<polyline class="${c}" points="${p.map(q=>q.map(v=>v.toFixed(1)).join()).join(' ')}"/>`,pin=(x,y,r=7)=>`<circle class="y" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${r}"/>`;
+const draw={
+ hand(t){let x=100,y=122,a=-.3;const J=[[x,y]],U=[],k=[86,60,44],b=[.1+.5*t,.06+.68*t,.04+.6*t];
+  let skin='';k.forEach((l,i)=>{a+=b[i];const X=x+Math.cos(a)*l,Y=y+Math.sin(a)*l,w=[46,40,34][i];
+   skin+=`<line x1="${x}" y1="${y}" x2="${X}" y2="${Y}" stroke="var(--ink)" stroke-width="${w+5}" stroke-linecap="round"/>`;J.push([X,Y,a]);
+   const mx=(x+X)/2,my=(y+Y)/2;U.push([mx+Math.sin(a)*44,my-Math.cos(a)*44,mx+Math.sin(a)*20,my-Math.cos(a)*20]);x=X;y=Y});
+  k.forEach((l,i)=>{skin+=`<line x1="${J[i][0]}" y1="${J[i][1]}" x2="${J[i+1][0]}" y2="${J[i+1][1]}" stroke="var(--stone)" stroke-width="${[46,40,34][i]-1}" stroke-linecap="round"/>`});
+  return `<rect class="f" x="-10" y="84" width="112" height="98" rx="26" style="fill:var(--stone)"/>`+skin+`<rect class="f" x="14" y="50" width="58" height="36"/>`+U.map(u=>line('l',[[u[0],u[1]],[u[2],u[3]]])).join('')+line('c',[[72,66],...U.map(u=>[u[0],u[1]])])+pin(72,66)+U.map(u=>pin(u[0],u[1])).join('')},
+ arm(t){const bx=92,by=196,l=104,m=92,tx=176+118*t,ty=96+70*Math.sin(t*3.1),dx=tx-bx,dy=ty-by,D=Math.min(Math.hypot(dx,dy),l+m-2),a=Math.atan2(dy,dx)-Math.acos((l*l+D*D-m*m)/(2*l*D)),ex=bx+Math.cos(a)*l,ey=by+Math.sin(a)*l,c=Math.atan2(ty-ey,tx-ex),X=ex+Math.cos(c)*m,Y=ey+Math.sin(c)*m,o=7+9*(1-t);
+  const seg=(x,y,X,Y,w)=>`<line x1="${x}" y1="${y}" x2="${X}" y2="${Y}" stroke="var(--ink)" stroke-width="${w+6}" stroke-linecap="round"/><line x1="${x}" y1="${y}" x2="${X}" y2="${Y}" stroke="var(--stone)" stroke-width="${w}" stroke-linecap="round"/>`;
+  return `<path class="l" d="M20 236H340"/><path class="f" d="M52 236l14-34h52l14 34z" style="fill:var(--stone)"/>`+seg(bx,by,ex,ey,26)+seg(ex,ey,X,Y,18)+`<g transform="translate(${X} ${Y})"><path class="c" d="M-14 8H14M-${o} 8v22l5 10M${o} 8v22l-5 10"/></g>`+pin(bx,by,10)+pin(ex,ey,9)+pin(X,Y,8)},
+ bot(t){const x=14+120*t,r=t*120/30*57.3,wh=c=>`<g transform="translate(${c} 206) rotate(${r})"><circle class="f" r="30" style="fill:var(--ink)"/><circle r="17" fill="var(--bg)"/><path class="l" d="M-17 0H17M0-17V17"/></g>`+pin(c,206,6);
+  return `<path class="l" d="M0 237H360"/><g transform="translate(${x} 0)"><path class="f" d="M8 136H150L206 200V210H8z" style="fill:var(--stone)"/><path class="c" d="M152 138L206 200"/><path class="l" d="M30 136v-34h74v34M67 102V72M30 160h92M40 136l18-34M76 136l18-34"/><rect class="f" x="46" y="48" width="42" height="25"/><path class="c" d="M50 60H84"/>${wh(46)}${wh(140)}</g>`}};
+for(const k in draw){const s=$(k),set=t=>s.innerHTML=draw[k](Math.max(0,Math.min(1,t)));set(.35);
+ s.addEventListener('pointermove',e=>{const b=s.getBoundingClientRect();set((e.clientX-b.left)/b.width)})}
+}
+</script>
+</body>
+</html>
