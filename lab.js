@@ -39,6 +39,8 @@ function letterbox(src, W, H) {
   return { x, s, dx, dy };
 }
 const iou = (a, b) => { const w = Math.min(a.x2, b.x2) - Math.max(a.x1, b.x1), h = Math.min(a.y2, b.y2) - Math.max(a.y1, b.y1); if (w <= 0 || h <= 0) return 0; const i = w * h; return i / ((a.x2 - a.x1) * (a.y2 - a.y1) + (b.x2 - b.x1) * (b.y2 - b.y1) - i); };
+/* A plate found twice: drop a box that lies mostly inside a stronger one */
+const dropNested = (boxes, share = .6) => { const keep = []; for (const b of [...boxes].sort((p, q) => q.score - p.score)) { const a = Math.max(1e-9, (b.x2 - b.x1) * (b.y2 - b.y1)); if (keep.every(k => Math.max(0, Math.min(b.x2, k.x2) - Math.max(b.x1, k.x1)) * Math.max(0, Math.min(b.y2, k.y2) - Math.max(b.y1, k.y1)) / a <= share)) keep.push(b); } return keep; };
 async function detect(name, src, W, H, conf, overlap) {
   const net = await model(name), { x, s, dx, dy } = letterbox(src, W, H);
   const out = (await run(net, { image: new ort.Tensor('float32', x, [1, 3, H, W]) })).grid, o = out.data, [, C, h, w] = out.dims, n = h * w, all = [];
@@ -104,7 +106,7 @@ function compose(boxes) {
 }
 const readPlate = async crop => { const b = await detect('reader', crop, 224, 128, .35, .35); return { boxes: b, score: b.length ? b.reduce((s, x) => s + x.score, 0) / b.length : 0, ...compose(b) }; };
 async function platesIn(src) {
-  const found = await detect('plate', src, 320, 256, .2, .4), out = [];
+  const found = dropNested(await detect('plate', src, 320, 256, .2, .4)), out = [];
   for (const b of found.slice(0, 4)) {
     const px = (b.x2 - b.x1) * .06, py = (b.y2 - b.y1) * .06, x = Math.max(0, b.x1 - px | 0), y = Math.max(0, b.y1 - py | 0);
     const c = canvas(Math.max(1, Math.min(src.width, b.x2 + px + 1) - x | 0), Math.max(1, Math.min(src.height, b.y2 + py + 1) - y | 0));
