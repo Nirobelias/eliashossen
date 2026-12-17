@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Try the projects | Md Elias Hossen</title>
+<meta name="claude:search" content="Interactive demos of three engineering projects by Md Elias Hossen, running in the browser. Drive a model car that brakes for obstacles, read Bangla vehicle number plates from a photo, and check a 3D print photo for defects. Each demo links to its paper and code.">
+<meta name="description" content="Three research projects you can try in your browser: a car that brakes for obstacles, a Bangla number plate reader and a 3D print defect finder.">
+<link rel="icon" href="favicon.png">
+<style>
+@font-face{font-family:Archivo;src:url(archivo.woff2) format('woff2');font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+@font-face{font-family:'Source Serif 4';src:url(source-serif.woff2) format('woff2');font-weight:200 900;font-display:swap}
+@font-face{font-family:'Hind Siliguri';src:url(try/hind-siliguri.woff2) format('woff2');font-weight:600;font-display:swap;unicode-range:U+0951-0952,U+0964-0965,U+0980-09FE,U+200C-200D,U+25CC}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#171b1d);--ink:light-dark(#14181b,#eceeec);--soft:light-dark(#4a5256,#b3babb);--line:light-dark(#c9cdcb,#3a4144);--stone:light-dark(#c3c6c4,#353b3d);--cobalt:#1238c4;--link:light-dark(#1238c4,#9db4ff);--yellow:#ffc61a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Serif 4",Georgia,serif;overflow-x:clip}
+h1,h2,h3,nav,button,.btn,label,select,input,output,.say{font-family:Archivo,"Hind Siliguri","Helvetica Neue",Arial,sans-serif}
+h1,h2{font-size:clamp(32px,4.6vw,50px);line-height:1.05;font-weight:760;font-stretch:118%;letter-spacing:-.02em;margin:0 0 16px;text-wrap:balance}
+p{margin:0 0 16px;max-width:66ch}a{color:var(--link);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+.in{max-width:1240px;margin:auto;padding:0 clamp(18px,4vw,44px)}
+section{padding:clamp(48px,6vw,84px) 0}
+canvas,img{max-width:100%}
+button,.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 20px;border:0;border-radius:0;background:var(--cobalt);color:#fff;font-size:16px;font-weight:600;text-decoration:none;cursor:pointer}
+button:disabled{opacity:.6;cursor:wait}
+select,input[type=text]{width:100%;min-height:44px;padding:8px 10px;border:1.5px solid currentColor;border-radius:0;background:var(--bg);color:var(--ink);font-size:16px}
+label{display:block;font-size:15px;font-weight:600}
+label span{display:flex;justify-content:space-between;gap:10px;margin-bottom:4px}
+input[type=range]{appearance:none;-webkit-appearance:none;width:100%;height:36px;margin:0;background:linear-gradient(currentColor,currentColor) center/100% 3px no-repeat;cursor:pointer}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;border-radius:50%;background:var(--yellow);border:2px solid #14181b}
+input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;background:var(--yellow);border:2px solid #14181b}
+.file{position:relative;overflow:hidden}.file input{position:absolute;inset:0;opacity:0;cursor:pointer;font-size:100px}.file:focus-within{outline:3px solid var(--yellow);outline-offset:3px}
+.say{font-size:18px;line-height:1.35;font-weight:650;min-height:2.7em;margin:14px 0 0;max-width:none}
+.src{font-size:16px;margin:26px 0 0}
+.intro{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:20px clamp(24px,4vw,56px);align-items:center}
+.intro figure{margin:0}.intro img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.intro figcaption,.note{font:500 13px/1.4 Archivo,sans-serif;margin-top:6px;opacity:.8}
+@media(max-width:760px){.intro{grid-template-columns:minmax(0,1fr)}.intro figure{max-width:520px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--ink);color:var(--bg)}
+nav .in{display:flex;gap:4px 22px;align-items:center;min-height:56px;overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;color:inherit;text-decoration:none;font-size:15px;font-weight:500;padding:11px 0}nav a:hover{text-decoration:underline}
+nav a:first-child{font-weight:750;font-stretch:115%;margin-right:auto;padding-right:16px}
+#car{background:var(--cobalt);color:#fff;padding-top:clamp(30px,4vw,52px)}
+#car p{color:#e3e9ff}#car a{color:#fff}
+.stage{position:relative;margin:24px 0 0}
+#road{display:block;width:100%;height:clamp(220px,42vh,480px);background:#cfdfe6}
+.eye{position:absolute;right:12px;top:12px;margin:0;width:clamp(88px,14vw,168px);background:#14181b;color:#fff;padding:5px 5px 4px}
+.eye canvas{display:block;width:100%;image-rendering:pixelated;background:#777}
+.eye figcaption{font:500 13px/1.3 Archivo,sans-serif;padding-top:4px}
+.dash{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 30px;margin-top:20px;align-items:end}
+#car select{background:#fff;color:#14181b;border-color:#fff}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px clamp(24px,4vw,56px);margin-top:20px}
+#go{background:var(--yellow);color:#14181b;min-width:160px;font-size:18px}
+#car .say{color:#fff}.say[data-s=bad]::before{content:"";display:inline-block;width:.7em;height:.7em;margin-right:.5em;background:#ff4b3e}.say[data-s=ok]::before{content:"";display:inline-block;width:.7em;height:.7em;margin-right:.5em;border-radius:50%;background:#39c46a}
+#runs{list-style:none;margin:0;padding:0;font:500 15px/1.35 Archivo,sans-serif}
+#runs li{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,3fr) 6.2em;gap:12px;align-items:center;padding:7px 0;border-top:1px solid #6f88e6}
+#runs i{height:10px;background:#0c2a9b}#runs b{display:block;height:100%;background:var(--yellow)}
+@media(max-width:820px){.dash{grid-template-columns:repeat(2,minmax(0,1fr))}.row{grid-template-columns:minmax(0,1fr)}}
+</style>
+<nav aria-label="Main"><div class="in"><a href="./">Elias Hossen</a><a href="#car">Car</a><a href="#plates">Number plates</a><a href="#prints">3D prints</a><a href="./#papers">Papers</a></div></nav>
+<section id="car"><div class="in">
+  <div class="intro"><div>
+  <h1>Will the car stop in time?</h1>
+  <p>This model car has one small camera and a neural network that looks for people, cars and motorcycles. It works out how far away they are and brakes by itself. Choose the conditions and press Drive.</p>
+  </div><figure><img src="try/car-cover.jpg" width="960" height="540" alt="A small hand-built car with a camera board on a tabletop test track, a toy pedestrian standing in its lane"><figcaption>Illustration made with Gemini.</figcaption></figure></div>
+  <div class="stage">
+    <canvas id="road" role="img" aria-label="Road ahead of the model car, with the obstacle the network has found"></canvas>
+    <figure class="eye"><canvas id="eye" width="96" height="96" role="img" aria-label="The 96 by 96 pixel picture the network sees"></canvas><figcaption id="lines">What the car sees</figcaption></figure>
+  </div>
+  <div class="dash">
+    <label><span>In the road</span><select id="r-what"><option value="0">Pedestrian</option><option value="1">Car</option><option value="2">Motorcycle</option></select></label>
+    <label><span>Speed <output id="r-speed-o"></output></span><input id="r-speed" type="range" min="20" max="60" step="5" value="40"></label>
+    <label><span>Delay before braking <output id="r-late-o"></output></span><input id="r-late" type="range" min="100" max="1000" step="50" value="800"></label>
+    <label><span>Road surface</span><select id="r-mu"><option value="0.4">Wet</option><option value="0.7">Dry</option></select></label>
+    <label><span>Brake when closer than <output id="r-gap-o"></output></span><input id="r-gap" type="range" min="20" max="80" step="5" value="50"></label>
+    <button id="go" type="button">Drive</button>
+  </div>
+  <div class="row">
+    <p class="say" id="road-say" role="status" style="margin:0">In our paper the delay averaged 797 ms. See what happens as you shorten it.</p>
+    <ul id="runs" aria-label="Your last runs"></ul>
+  </div>
+  <p class="src">A simulation at model-car scale, based on <a href="https://www.researchgate.net/publication/386574083_Sustainable_Vehicle_Obstacle_Detection_and_Collision_Avoidance_Machine_Learning_of_Things_MLoT_System">our 2024 paper</a>. <a href="https://github.com/Nirobelias/mlot-collision-avoidance">Get the code</a>, including the version for an ESP32 camera board.</p>
+</div></section>
+
+<style>
+.bench{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:24px clamp(24px,4vw,56px);margin-top:28px;align-items:start}
+.view{background:light-dark(#e6e8e7,#22282a);min-height:260px;display:grid;place-items:center}
+.view canvas{display:block;max-height:520px;width:auto;height:auto}
+.samples{display:flex;gap:10px;margin:12px 0 0;overflow-x:auto;padding:4px}
+.samples button{flex:none;padding:0;min-height:0;background:none;border:3px solid transparent}.samples button[aria-pressed=true]{border-color:var(--link)}
+.samples img{display:block;width:104px;height:78px;object-fit:cover}
+.tools{display:flex;flex-wrap:wrap;gap:12px;margin-top:14px}
+.plate{border-top:2px solid var(--ink);padding:16px 0}.plate .crop{display:block;max-height:110px;width:auto}
+.bn{white-space:pre-line;font:600 clamp(28px,3.4vw,40px)/1.3 "Hind Siliguri",sans-serif;margin:8px 0 2px}.plate p:last-child{margin:0}
+#mk{border-top:2px solid var(--ink);padding-top:18px;margin-top:24px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px 18px}
+#mk h3{grid-column:1/-1;margin:0;font-size:20px}#mk .wide{grid-column:1/-1}
+.tick{display:flex;align-items:center;gap:10px;min-height:44px}.tick input{width:22px;height:22px;accent-color:var(--cobalt)}
+#prints{background:var(--stone)}#prints .samples button[aria-pressed=true]{border-color:var(--cobalt)}
+@media(max-width:860px){.bench{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="plates"><div class="in">
+  <div class="intro"><div>
+  <h2>Read a Bangla number plate</h2>
+  <p>One network finds the plate and a second one reads it. It knows all 64 districts, 30 class letters and the Bangla digits. Pick a picture, use your own photo, or make a plate.</p>
+  </div><figure><img src="try/anpr-cover.jpg" width="960" height="540" alt="A campus gate in the evening with a barrier, a security booth and a camera on a pole, and a green auto-rickshaw waiting" loading="lazy"><figcaption>Illustration made with Gemini.</figcaption></figure></div>
+  <div class="bench">
+    <div>
+      <div class="view"><canvas id="plate-view" width="640" height="420" role="img" aria-label="Your picture, with any plates outlined"></canvas></div>
+      <div class="samples" id="plate-samples" aria-label="Sample pictures"></div>
+      <p class="note">The samples are drawn by the project's own generator, like the training pictures.</p>
+      <div class="tools"><label class="btn file">Use my photo<input id="plate-file" type="file" accept="image/*"></label></div>
+    </div>
+    <div>
+      <p class="say" id="plate-say" role="status" style="margin-top:0">Choose a picture to start.</p>
+      <div id="plate-out"></div>
+      <form id="mk">
+        <h3>Make a plate</h3>
+        <label class="wide"><span>District</span><select id="mk-place"></select></label>
+        <label><span>Letter</span><select id="mk-letter"></select></label>
+        <label><span>Six digits</span><input id="mk-num" type="text" inputmode="numeric" maxlength="7" value="123456" autocomplete="off"></label>
+        <label class="tick"><input id="mk-metro" type="checkbox" checked>Metro plate</label>
+        <button type="submit">Make and read it</button>
+      </form>
+    </div>
+  </div>
+  <p class="src">Trained on generated pictures, not real street photos, so real plates can be misread. Based on <a href="https://www.researchgate.net/publication/397884848_AUTOMATIC_REAL_TIME_VEHICLE_ANY_TYPE_OF_NUMBER_PLATE_RECOGNITION">our 2025 paper</a>. <a href="https://github.com/Nirobelias/bangla-anpr">Get the code</a>.</p>
+</div></section>
+
+<section id="prints"><div class="in">
+  <div class="intro"><div>
+  <h2>Catch a bad 3D print</h2>
+  <p>A camera checks the part while it prints. If the network is sure enough that it sees a defect, the printer stops before more plastic is wasted.</p>
+  </div><figure><img src="try/print-cover.jpg" width="960" height="540" alt="A 3D printer mid-print with a webcam pointed at a light blue part and a small computer on the frame" loading="lazy"><figcaption>Illustration made with Gemini.</figcaption></figure></div>
+  <div class="bench">
+    <div>
+      <div class="view"><canvas id="print-view" width="640" height="420" role="img" aria-label="Your picture, with any defects outlined"></canvas></div>
+      <div class="samples" id="print-samples" aria-label="Sample pictures"></div>
+      <p class="note">Samples 1 to 5 are realistic photos made with Gemini: a good print, then under-extrusion, a layer shift, blobs and stringing. Sample 6 is drawn like the training pictures.</p>
+      <div class="tools"><label class="btn file">Use my photo<input id="print-file" type="file" accept="image/*"></label></div>
+    </div>
+    <div>
+      <p class="say" id="print-say" role="status" style="margin-top:0">Choose a picture to start.</p>
+      <label style="margin-top:20px"><span>Stop when the score is above <output id="print-thr-o">0.50</output></span><input id="print-thr" type="range" min="5" max="95" value="50"></label>
+      <p>Our paper used 0.3. This model stops too many good prints at 0.3, so it starts at 0.5. A lower setting catches more defects but also stops more good prints.</p>
+    </div>
+  </div>
+  <p class="src">Trained only on generated pictures. On realistic photos it cannot yet tell good prints from bad ones, so treat its answer as a guess. Based on <a href="https://www.researchgate.net/publication/417273188_Integrating_Artificial_Intelligence_and_IoT_in_Automation_of_a_Manufacturing_Device">our 2022 paper</a>. <a href="https://github.com/Nirobelias/print-defect-monitor">Get the code</a>, which connects to a printer through OctoPrint.</p>
+</div></section>
+
+<footer style="background:#14181b;color:#eceeec;padding:44px 0"><div class="in"><p style="margin:0">Your pictures stay on your device. Everything here runs in your browser. <a href="./" style="color:#fff">Back to my site</a></p></div></footer>
+<script>
+for (const [id, n] of [['plate', 6], ['print', 6]]) document.getElementById(id + '-samples').innerHTML = Array.from({ length: n }, (_, i) => `<button type="button" data-u="try/${id}-${i + 1}.jpg" aria-pressed="false" aria-label="${id === 'print' ? ['Good print', 'Under-extrusion', 'Layer shift', 'Blobs', 'Stringing', 'Drawn sample'][i] : 'Sample ' + (i + 1)}"><img src="try/${id}-${i + 1}.jpg" alt="" width="104" height="78" loading="lazy"></button>`).join('');
+</script>
+<script src="lab.js"></script>
+</body>
+</html>
