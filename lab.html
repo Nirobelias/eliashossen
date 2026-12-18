@@ -9,23 +9,21 @@
 <link rel="icon" href="favicon.png">
 <style>
 @font-face{font-family:Archivo;src:url(archivo.woff2) format('woff2');font-weight:100 900;font-stretch:62% 125%;font-display:swap}
-@font-face{font-family:'Source Serif 4';src:url(source-serif.woff2) format('woff2');font-weight:200 900;font-display:swap}
 @font-face{font-family:'Hind Siliguri';src:url(try/hind-siliguri.woff2) format('woff2');font-weight:600;font-display:swap;unicode-range:U+0951-0952,U+0964-0965,U+0980-09FE,U+200C-200D,U+25CC}
-:root{color-scheme:light dark;--bg:light-dark(#fff,#171b1d);--ink:light-dark(#14181b,#eceeec);--soft:light-dark(#4a5256,#b3babb);--line:light-dark(#c9cdcb,#3a4144);--stone:light-dark(#c3c6c4,#353b3d);--cobalt:#1238c4;--link:light-dark(#1238c4,#9db4ff);--yellow:#ffc61a}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:dark;--bg:#071029;--deep:#050b1e;--ink:#e8f0ff;--soft:#9cb0d4;--line:#22355f;--stone:#0c1838;--cobalt:#5ce1ff;--link:#5ce1ff;--yellow:#ffc61a;--glow:rgba(92,225,255,.28)}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:64px}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Serif 4",Georgia,serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.62 Archivo,"Hind Siliguri","Helvetica Neue",Arial,sans-serif;overflow-x:clip}
 h1,h2,h3,nav,button,.btn,label,select,input,output,.say{font-family:Archivo,"Hind Siliguri","Helvetica Neue",Arial,sans-serif}
-h1,h2{font-size:clamp(32px,4.6vw,50px);line-height:1.05;font-weight:760;font-stretch:118%;letter-spacing:-.02em;margin:0 0 16px;text-wrap:balance}
-p{margin:0 0 16px;max-width:66ch}a{color:var(--link);text-underline-offset:3px}
+h1,h2{font-size:clamp(32px,4.6vw,52px);line-height:1.03;font-weight:780;font-stretch:125%;letter-spacing:-.02em;margin:0 0 16px;text-wrap:balance}
+p{margin:0 0 16px;max-width:66ch;color:var(--soft)}a{color:var(--link);text-underline-offset:3px}
 :focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
 .in{max-width:1240px;margin:auto;padding:0 clamp(18px,4vw,44px)}
 section{padding:clamp(48px,6vw,84px) 0}
 canvas,img{max-width:100%}
-button,.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 20px;border:0;border-radius:0;background:var(--cobalt);color:#fff;font-size:16px;font-weight:600;text-decoration:none;cursor:pointer}
+button,.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 20px;border:0;border-radius:0;background:var(--cobalt);color:var(--deep);font-size:16px;font-weight:700;text-decoration:none;cursor:pointer;box-shadow:0 0 22px var(--glow)}
 button:disabled{opacity:.6;cursor:wait}
-select,input[type=text]{width:100%;min-height:44px;padding:8px 10px;border:1.5px solid currentColor;border-radius:0;background:var(--bg);color:var(--ink);font-size:16px}
+select,input[type=text]{width:100%;min-height:44px;padding:8px 10px;border:1.5px solid var(--line);border-radius:0;background:var(--deep);color:var(--ink);font-size:16px}
 label{display:block;font-size:15px;font-weight:600}
 label span{display:flex;justify-content:space-between;gap:10px;margin-bottom:4px}
 input[type=range]{appearance:none;-webkit-appearance:none;width:100%;height:36px;margin:0;background:linear-gradient(currentColor,currentColor) center/100% 3px no-repeat;cursor:pointer}
@@ -35,8 +33,8 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
 .say{font-size:18px;line-height:1.35;font-weight:650;min-height:2.7em;margin:14px 0 0;max-width:none}
 .src{font-size:16px;margin:26px 0 0}
 .intro{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:20px clamp(24px,4vw,56px);align-items:center}
-.intro figure{margin:0}.intro img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
-.intro figcaption,.note{font:500 13px/1.4 Archivo,sans-serif;margin-top:6px;opacity:.8}
+.intro figure{margin:0 0 30px;position:relative;padding:10px;background:linear-gradient(var(--link),var(--link)) 0 0/22px 2px,linear-gradient(var(--link),var(--link)) 0 0/2px 22px,linear-gradient(var(--link),var(--link)) 100% 0/22px 2px,linear-gradient(var(--link),var(--link)) 100% 0/2px 22px,linear-gradient(var(--link),var(--link)) 0 100%/22px 2px,linear-gradient(var(--link),var(--link)) 0 100%/2px 22px,linear-gradient(var(--link),var(--link)) 100% 100%/22px 2px,linear-gradient(var(--link),var(--link)) 100% 100%/2px 22px;background-repeat:no-repeat}.intro figcaption{position:absolute;left:0;top:calc(100% + 4px)}.intro img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.intro figcaption,.note{font:500 13px/1.4 Archivo,sans-serif;margin-top:6px;color:var(--soft)}
 @media(max-width:760px){.intro{grid-template-columns:minmax(0,1fr)}.intro figure{max-width:520px}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
@@ -44,25 +42,25 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
 <body>
 
 <style>
-nav{position:sticky;top:0;z-index:5;background:var(--ink);color:var(--bg)}
+nav{position:sticky;top:0;z-index:5;background:rgba(7,16,41,.8);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:var(--soft);border-bottom:1px solid var(--line)}
 nav .in{display:flex;gap:4px 22px;align-items:center;min-height:56px;overflow-x:auto;scrollbar-width:none}
-nav a{flex:none;color:inherit;text-decoration:none;font-size:15px;font-weight:500;padding:11px 0}nav a:hover{text-decoration:underline}
-nav a:first-child{font-weight:750;font-stretch:115%;margin-right:auto;padding-right:16px}
-#car{background:var(--cobalt);color:#fff;padding-top:clamp(30px,4vw,52px)}
-#car p{color:#e3e9ff}#car a{color:#fff}
+nav a{flex:none;color:inherit;text-decoration:none;font-size:15px;font-weight:500;padding:11px 0}nav a:hover{color:var(--ink)}
+nav a:first-child{color:var(--ink);font-weight:760;font-stretch:125%;margin-right:auto;padding-right:16px}
+#car{background:radial-gradient(50% 60% at 80% 10%,rgba(32,110,255,.25),transparent 70%),var(--deep);color:var(--ink);padding-top:clamp(30px,4vw,52px)}
+#car a{color:var(--link)}
 .stage{position:relative;margin:24px 0 0}
-#road{display:block;width:100%;height:clamp(220px,42vh,480px);background:#cfdfe6}
-.eye{position:absolute;right:12px;top:12px;margin:0;width:clamp(88px,14vw,168px);background:#14181b;color:#fff;padding:5px 5px 4px}
+#road{display:block;width:100%;height:clamp(220px,42vh,480px);background:#cfdfe6;box-shadow:0 0 0 1px var(--line)}
+.eye{position:absolute;right:12px;top:12px;margin:0;width:clamp(88px,14vw,168px);background:var(--deep);box-shadow:0 0 0 1px var(--link),0 0 24px var(--glow);color:#fff;padding:5px 5px 4px}
 .eye canvas{display:block;width:100%;image-rendering:pixelated;background:#777}
 .eye figcaption{font:500 13px/1.3 Archivo,sans-serif;padding-top:4px}
 .dash{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 30px;margin-top:20px;align-items:end}
-#car select{background:#fff;color:#14181b;border-color:#fff}
+
 .row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px clamp(24px,4vw,56px);margin-top:20px}
 #go{background:var(--yellow);color:#14181b;min-width:160px;font-size:18px}
-#car .say{color:#fff}.say[data-s=bad]::before{content:"";display:inline-block;width:.7em;height:.7em;margin-right:.5em;background:#ff4b3e}.say[data-s=ok]::before{content:"";display:inline-block;width:.7em;height:.7em;margin-right:.5em;border-radius:50%;background:#39c46a}
+#car .say{color:var(--ink)}.say[data-s=bad]::before{content:"";display:inline-block;width:.7em;height:.7em;margin-right:.5em;background:#ff4b3e}.say[data-s=ok]::before{content:"";display:inline-block;width:.7em;height:.7em;margin-right:.5em;border-radius:50%;background:#39c46a}
 #runs{list-style:none;margin:0;padding:0;font:500 15px/1.35 Archivo,sans-serif}
-#runs li{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,3fr) 6.2em;gap:12px;align-items:center;padding:7px 0;border-top:1px solid #6f88e6}
-#runs i{height:10px;background:#0c2a9b}#runs b{display:block;height:100%;background:var(--yellow)}
+#runs li{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,3fr) 6.2em;gap:12px;align-items:center;padding:7px 0;border-top:1px solid var(--line)}
+#runs i{height:10px;background:#16285a}#runs b{display:block;height:100%;background:var(--yellow)}
 @media(max-width:820px){.dash{grid-template-columns:repeat(2,minmax(0,1fr))}.row{grid-template-columns:minmax(0,1fr)}}
 </style>
 <nav aria-label="Main"><div class="in"><a href="./">Elias Hossen</a><a href="#car">Car</a><a href="#plates">Number plates</a><a href="#prints">3D prints</a><a href="./#papers">Papers</a></div></nav>
@@ -92,15 +90,15 @@ nav a:first-child{font-weight:750;font-stretch:115%;margin-right:auto;padding-ri
 
 <style>
 .bench{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:24px clamp(24px,4vw,56px);margin-top:28px;align-items:start}
-.view{background:light-dark(#e6e8e7,#22282a);min-height:260px;display:grid;place-items:center}
+.view{background:#0a1636;box-shadow:inset 0 0 0 1px var(--line);min-height:260px;display:grid;place-items:center}
 .view canvas{display:block;max-height:520px;width:auto;height:auto}
 .samples{display:flex;gap:10px;margin:12px 0 0;overflow-x:auto;padding:4px}
 .samples button{flex:none;padding:0;min-height:0;background:none;border:3px solid transparent}.samples button[aria-pressed=true]{border-color:var(--link)}
 .samples img{display:block;width:104px;height:78px;object-fit:cover}
 .tools{display:flex;flex-wrap:wrap;gap:12px;margin-top:14px}
-.plate{border-top:2px solid var(--ink);padding:16px 0}.plate .crop{display:block;max-height:110px;width:auto}
-.bn{white-space:pre-line;font:600 clamp(28px,3.4vw,40px)/1.3 "Hind Siliguri",sans-serif;margin:8px 0 2px}.plate p:last-child{margin:0}
-#mk{border-top:2px solid var(--ink);padding-top:18px;margin-top:24px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px 18px}
+.plate{border-top:1px solid var(--line);padding:16px 0}.plate .crop{display:block;max-height:110px;width:auto}
+.bn{white-space:pre-line;color:var(--ink);font:600 clamp(28px,3.4vw,40px)/1.3 "Hind Siliguri",sans-serif;margin:8px 0 2px}.plate p:last-child{margin:0}
+#mk{border-top:1px solid var(--line);padding-top:18px;margin-top:24px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px 18px}
 #mk h3{grid-column:1/-1;margin:0;font-size:20px}#mk .wide{grid-column:1/-1}
 .tick{display:flex;align-items:center;gap:10px;min-height:44px}.tick input{width:22px;height:22px;accent-color:var(--cobalt)}
 #prints{background:var(--stone)}#prints .samples button[aria-pressed=true]{border-color:var(--cobalt)}
@@ -155,10 +153,10 @@ nav a:first-child{font-weight:750;font-stretch:115%;margin-right:auto;padding-ri
   <p class="src">Trained only on generated pictures. On realistic photos it cannot yet tell good prints from bad ones, so treat its answer as a guess. Based on <a href="https://www.researchgate.net/publication/417273188_Integrating_Artificial_Intelligence_and_IoT_in_Automation_of_a_Manufacturing_Device">our 2022 paper</a>. <a href="https://github.com/Nirobelias/print-defect-monitor">Get the code</a>, which connects to a printer through OctoPrint.</p>
 </div></section>
 
-<footer style="background:#14181b;color:#eceeec;padding:44px 0"><div class="in"><p style="margin:0">Your pictures stay on your device. Everything here runs in your browser. <a href="./" style="color:#fff">Back to my site</a></p></div></footer>
+<footer style="background:var(--deep);color:var(--soft);padding:44px 0;border-top:1px solid var(--line)"><div class="in"><p style="margin:0">Your pictures stay on your device. Everything here runs in your browser. <a href="./">Back to my site</a></p></div></footer>
 <script>
 for (const [id, n] of [['plate', 6], ['print', 6]]) document.getElementById(id + '-samples').innerHTML = Array.from({ length: n }, (_, i) => `<button type="button" data-u="try/${id}-${i + 1}.jpg" aria-pressed="false" aria-label="${id === 'print' ? ['Good print', 'Under-extrusion', 'Layer shift', 'Blobs', 'Stringing', 'Drawn sample'][i] : 'Sample ' + (i + 1)}"><img src="try/${id}-${i + 1}.jpg" alt="" width="104" height="78" loading="lazy"></button>`).join('');
 </script>
-<script src="lab.js?v=2"></script>
+<script src="lab.js?v=3"></script>
 </body>
 </html>
