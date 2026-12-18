@@ -8,32 +8,35 @@
 <meta name="description" content="Three research projects you can try in your browser: a car that brakes for obstacles, a Bangla number plate reader and a 3D print defect finder.">
 <link rel="icon" href="favicon.png">
 <style>
+@font-face{font-family:Newsreader;src:url(newsreader.woff2) format('woff2');font-weight:200 800;font-display:swap}
 @font-face{font-family:Archivo;src:url(archivo.woff2) format('woff2');font-weight:100 900;font-stretch:62% 125%;font-display:swap}
 @font-face{font-family:'Hind Siliguri';src:url(try/hind-siliguri.woff2) format('woff2');font-weight:600;font-display:swap;unicode-range:U+0951-0952,U+0964-0965,U+0980-09FE,U+200C-200D,U+25CC}
-:root{color-scheme:dark;--bg:#071029;--deep:#050b1e;--ink:#e8f0ff;--soft:#9cb0d4;--line:#22355f;--stone:#0c1838;--cobalt:#5ce1ff;--link:#5ce1ff;--yellow:#ffc61a;--glow:rgba(92,225,255,.28)}
+:root{color-scheme:light;--bg:#F7F6F2;--deep:#fff;--ink:#101C2C;--navy:#101C2C;--char:#20252B;--soft:#535d68;--line:#d9d6cc;--stone:#DCE3E8;--cobalt:#101C2C;--link:#253D50;--gold:#B69A67;--goldink:#7a6136;--yellow:#B69A67}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:64px}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.62 Archivo,"Hind Siliguri","Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--char);font:17px/1.62 Archivo,"Hind Siliguri","Helvetica Neue",Arial,sans-serif;overflow-x:clip}
 h1,h2,h3,nav,button,.btn,label,select,input,output,.say{font-family:Archivo,"Hind Siliguri","Helvetica Neue",Arial,sans-serif}
-h1,h2{font-size:clamp(32px,4.6vw,52px);line-height:1.03;font-weight:780;font-stretch:125%;letter-spacing:-.02em;margin:0 0 16px;text-wrap:balance}
-p{margin:0 0 16px;max-width:66ch;color:var(--soft)}a{color:var(--link);text-underline-offset:3px}
-:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+h1,h2{font:500 clamp(34px,4.6vw,56px)/1.04 Newsreader,Georgia,serif;font-optical-sizing:auto;letter-spacing:-.015em;color:var(--navy);margin:0 0 16px;text-wrap:balance}
+h3{font-family:Newsreader,Georgia,serif;font-weight:500;color:var(--navy)}
+p{margin:0 0 16px;max-width:66ch;color:var(--soft)}a{color:var(--link);text-decoration-color:var(--gold);text-decoration-thickness:1.5px;text-underline-offset:4px}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 .in{max-width:1240px;margin:auto;padding:0 clamp(18px,4vw,44px)}
 section{padding:clamp(48px,6vw,84px) 0}
 canvas,img{max-width:100%}
-button,.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 20px;border:0;border-radius:0;background:var(--cobalt);color:var(--deep);font-size:16px;font-weight:700;text-decoration:none;cursor:pointer;box-shadow:0 0 22px var(--glow)}
+button,.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 20px;border:0;border-radius:0;background:var(--cobalt);color:#F7F6F2;font-size:16px;font-weight:600;text-decoration:none;cursor:pointer}
+button:hover,.btn:hover{background:#253D50}
 button:disabled{opacity:.6;cursor:wait}
-select,input[type=text]{width:100%;min-height:44px;padding:8px 10px;border:1.5px solid var(--line);border-radius:0;background:var(--deep);color:var(--ink);font-size:16px}
+select,input[type=text]{width:100%;min-height:44px;padding:8px 10px;border:1px solid #c8c4b8;border-radius:0;background:#fff;color:var(--char);font-size:16px}
 label{display:block;font-size:15px;font-weight:600}
 label span{display:flex;justify-content:space-between;gap:10px;margin-bottom:4px}
 input[type=range]{appearance:none;-webkit-appearance:none;width:100%;height:36px;margin:0;background:linear-gradient(currentColor,currentColor) center/100% 3px no-repeat;cursor:pointer}
-input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;border-radius:50%;background:var(--yellow);border:2px solid #14181b}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;border-radius:50%;background:var(--gold);border:2px solid var(--navy)}
 input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;background:var(--yellow);border:2px solid #14181b}
-.file{position:relative;overflow:hidden}.file input{position:absolute;inset:0;opacity:0;cursor:pointer;font-size:100px}.file:focus-within{outline:3px solid var(--yellow);outline-offset:3px}
+.file{position:relative;overflow:hidden}.file input{position:absolute;inset:0;opacity:0;cursor:pointer;font-size:100px}.file:focus-within{outline:2px solid var(--gold);outline-offset:3px}
 .say{font-size:18px;line-height:1.35;font-weight:650;min-height:2.7em;margin:14px 0 0;max-width:none}
 .src{font-size:16px;margin:26px 0 0}
 .intro{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:20px clamp(24px,4vw,56px);align-items:center}
-.intro figure{margin:0 0 30px;position:relative;padding:10px;background:linear-gradient(var(--link),var(--link)) 0 0/22px 2px,linear-gradient(var(--link),var(--link)) 0 0/2px 22px,linear-gradient(var(--link),var(--link)) 100% 0/22px 2px,linear-gradient(var(--link),var(--link)) 100% 0/2px 22px,linear-gradient(var(--link),var(--link)) 0 100%/22px 2px,linear-gradient(var(--link),var(--link)) 0 100%/2px 22px,linear-gradient(var(--link),var(--link)) 100% 100%/22px 2px,linear-gradient(var(--link),var(--link)) 100% 100%/2px 22px;background-repeat:no-repeat}.intro figcaption{position:absolute;left:0;top:calc(100% + 4px)}.intro img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.intro figure{margin:0 14px 50px 0;position:relative;isolation:isolate}.intro figure::after{content:"";position:absolute;inset:12px -12px -12px 12px;border:1px solid var(--gold);z-index:-1}.intro figure img{display:block;width:100%;height:auto}.intro figcaption{position:absolute;left:0;top:calc(100% + 20px)}.intro img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
 .intro figcaption,.note{font:500 13px/1.4 Archivo,sans-serif;margin-top:6px;color:var(--soft)}
 @media(max-width:760px){.intro{grid-template-columns:minmax(0,1fr)}.intro figure{max-width:520px}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
@@ -42,28 +45,28 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
 <body>
 
 <style>
-nav{position:sticky;top:0;z-index:5;background:rgba(7,16,41,.8);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:var(--soft);border-bottom:1px solid var(--line)}
+nav{position:sticky;top:0;z-index:5;background:rgba(247,246,242,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:var(--char);border-bottom:1px solid var(--line)}
 nav .in{display:flex;gap:4px 22px;align-items:center;min-height:56px;overflow-x:auto;scrollbar-width:none}
-nav a{flex:none;color:inherit;text-decoration:none;font-size:15px;font-weight:500;padding:11px 0}nav a:hover{color:var(--ink)}
-nav a:first-child{color:var(--ink);font-weight:760;font-stretch:125%;margin-right:auto;padding-right:16px}
-#car{background:radial-gradient(50% 60% at 80% 10%,rgba(32,110,255,.25),transparent 70%),var(--deep);color:var(--ink);padding-top:clamp(30px,4vw,52px)}
-#car a{color:var(--link)}
+nav a{flex:none;color:inherit;text-decoration:none;font-size:15px;font-weight:500;padding:11px 0}nav a:hover{color:var(--navy);text-decoration:underline;text-decoration-color:var(--gold)}
+nav a:first-child{color:var(--navy);font:600 20px/1 Newsreader,Georgia,serif;margin-right:auto;padding-right:16px}
+#car{background:var(--navy);color:#e3e8ee;padding-top:clamp(30px,4vw,52px)}
+#car a{color:#F7F6F2}#car h1{color:#F7F6F2}#car p{color:#c9d1da}#car label{color:#F7F6F2}#car select{background:#182739;color:#F7F6F2;border-color:#3a4b5e}#car .intro figcaption{color:#aeb8c3}
 .stage{position:relative;margin:24px 0 0}
-#road{display:block;width:100%;height:clamp(220px,42vh,480px);background:#cfdfe6;box-shadow:0 0 0 1px var(--line)}
-.eye{position:absolute;right:12px;top:12px;margin:0;width:clamp(88px,14vw,168px);background:var(--deep);box-shadow:0 0 0 1px var(--link),0 0 24px var(--glow);color:#fff;padding:5px 5px 4px}
+#road{display:block;width:100%;height:clamp(220px,42vh,480px);background:#cfdfe6}
+.eye{position:absolute;right:12px;top:12px;margin:0;width:clamp(88px,14vw,168px);background:var(--navy);box-shadow:0 0 0 1px var(--gold);color:#fff;padding:5px 5px 4px}
 .eye canvas{display:block;width:100%;image-rendering:pixelated;background:#777}
 .eye figcaption{font:500 13px/1.3 Archivo,sans-serif;padding-top:4px}
 .dash{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 30px;margin-top:20px;align-items:end}
 
 .row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px clamp(24px,4vw,56px);margin-top:20px}
-#go{background:var(--yellow);color:#14181b;min-width:160px;font-size:18px}
-#car .say{color:var(--ink)}.say[data-s=bad]::before{content:"";display:inline-block;width:.7em;height:.7em;margin-right:.5em;background:#ff4b3e}.say[data-s=ok]::before{content:"";display:inline-block;width:.7em;height:.7em;margin-right:.5em;border-radius:50%;background:#39c46a}
+#go{background:var(--gold);color:var(--navy);min-width:160px;font-size:18px}
+#car .say{color:#F7F6F2}.say[data-s=bad]::before{content:"";display:inline-block;width:.7em;height:.7em;margin-right:.5em;background:#ff4b3e}.say[data-s=ok]::before{content:"";display:inline-block;width:.7em;height:.7em;margin-right:.5em;border-radius:50%;background:#39c46a}
 #runs{list-style:none;margin:0;padding:0;font:500 15px/1.35 Archivo,sans-serif}
-#runs li{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,3fr) 6.2em;gap:12px;align-items:center;padding:7px 0;border-top:1px solid var(--line)}
-#runs i{height:10px;background:#16285a}#runs b{display:block;height:100%;background:var(--yellow)}
+#runs li{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,3fr) 6.2em;gap:12px;align-items:center;padding:7px 0;border-top:1px solid #34465a}
+#runs i{height:10px;background:#243449}#runs b{display:block;height:100%;background:var(--yellow)}
 @media(max-width:820px){.dash{grid-template-columns:repeat(2,minmax(0,1fr))}.row{grid-template-columns:minmax(0,1fr)}}
 </style>
-<nav aria-label="Main"><div class="in"><a href="./">Elias Hossen</a><a href="#car">Car</a><a href="#plates">Number plates</a><a href="#prints">3D prints</a><a href="./#papers">Papers</a></div></nav>
+<nav aria-label="Main"><div class="in"><a href="./">Md Elias Hossen</a><a href="#car">Car</a><a href="#plates">Number plates</a><a href="#prints">3D prints</a><a href="./#papers">Papers</a></div></nav>
 <section id="car"><div class="in">
   <div class="intro"><div>
   <h1>Will the car stop in time?</h1>
@@ -90,10 +93,10 @@ nav a:first-child{color:var(--ink);font-weight:760;font-stretch:125%;margin-righ
 
 <style>
 .bench{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:24px clamp(24px,4vw,56px);margin-top:28px;align-items:start}
-.view{background:#0a1636;box-shadow:inset 0 0 0 1px var(--line);min-height:260px;display:grid;place-items:center}
+.view{background:#e9ecee;box-shadow:inset 0 0 0 1px var(--line);min-height:260px;display:grid;place-items:center}
 .view canvas{display:block;max-height:520px;width:auto;height:auto}
 .samples{display:flex;gap:10px;margin:12px 0 0;overflow-x:auto;padding:4px}
-.samples button{flex:none;padding:0;min-height:0;background:none;border:3px solid transparent}.samples button[aria-pressed=true]{border-color:var(--link)}
+.samples button{flex:none;padding:0;min-height:0;background:none;border:3px solid transparent}.samples button[aria-pressed=true]{border-color:var(--gold)}
 .samples img{display:block;width:104px;height:78px;object-fit:cover}
 .tools{display:flex;flex-wrap:wrap;gap:12px;margin-top:14px}
 .plate{border-top:1px solid var(--line);padding:16px 0}.plate .crop{display:block;max-height:110px;width:auto}
@@ -101,7 +104,7 @@ nav a:first-child{color:var(--ink);font-weight:760;font-stretch:125%;margin-righ
 #mk{border-top:1px solid var(--line);padding-top:18px;margin-top:24px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px 18px}
 #mk h3{grid-column:1/-1;margin:0;font-size:20px}#mk .wide{grid-column:1/-1}
 .tick{display:flex;align-items:center;gap:10px;min-height:44px}.tick input{width:22px;height:22px;accent-color:var(--cobalt)}
-#prints{background:var(--stone)}#prints .samples button[aria-pressed=true]{border-color:var(--cobalt)}
+#prints{background:var(--stone)}#prints .samples button[aria-pressed=true]{border-color:var(--navy)}
 @media(max-width:860px){.bench{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section id="plates"><div class="in">
@@ -153,10 +156,10 @@ nav a:first-child{color:var(--ink);font-weight:760;font-stretch:125%;margin-righ
   <p class="src">Trained only on generated pictures. On realistic photos it cannot yet tell good prints from bad ones, so treat its answer as a guess. Based on <a href="https://www.researchgate.net/publication/417273188_Integrating_Artificial_Intelligence_and_IoT_in_Automation_of_a_Manufacturing_Device">our 2022 paper</a>. <a href="https://github.com/Nirobelias/print-defect-monitor">Get the code</a>, which connects to a printer through OctoPrint.</p>
 </div></section>
 
-<footer style="background:var(--deep);color:var(--soft);padding:44px 0;border-top:1px solid var(--line)"><div class="in"><p style="margin:0">Your pictures stay on your device. Everything here runs in your browser. <a href="./">Back to my site</a></p></div></footer>
+<footer style="background:var(--navy);color:#c9d1da;padding:44px 0"><div class="in"><p style="margin:0">Your pictures stay on your device. Everything here runs in your browser. <a href="./" style="color:#F7F6F2">Back to my site</a></p></div></footer>
 <script>
 for (const [id, n] of [['plate', 6], ['print', 6]]) document.getElementById(id + '-samples').innerHTML = Array.from({ length: n }, (_, i) => `<button type="button" data-u="try/${id}-${i + 1}.jpg" aria-pressed="false" aria-label="${id === 'print' ? ['Good print', 'Under-extrusion', 'Layer shift', 'Blobs', 'Stringing', 'Drawn sample'][i] : 'Sample ' + (i + 1)}"><img src="try/${id}-${i + 1}.jpg" alt="" width="104" height="78" loading="lazy"></button>`).join('');
 </script>
-<script src="lab.js?v=3"></script>
+<script src="lab.js?v=4"></script>
 </body>
 </html>

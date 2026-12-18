@@ -9,4 +9,6 @@ Live at https://nirobelias.github.io/eliashossen/
 
 Pictures in img/ and the cover and print photos in try/ are illustrations made with Gemini, and the pages label them that way.
 
-Fonts are Archivo, Source Serif 4 and Hind Siliguri, all under the SIL Open Font License.
+The 3D concrete core on the home page is core3d.js, built from build/core3d.src.js with three.js (MIT licence, notice kept in the file) and esbuild.
+
+Fonts are Newsreader, Archivo, Source Serif 4 and Hind Siliguri, all under the SIL Open Font License.
