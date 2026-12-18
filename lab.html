@@ -159,6 +159,6 @@ nav a:first-child{font-weight:750;font-stretch:115%;margin-right:auto;padding-ri
 <script>
 for (const [id, n] of [['plate', 6], ['print', 6]]) document.getElementById(id + '-samples').innerHTML = Array.from({ length: n }, (_, i) => `<button type="button" data-u="try/${id}-${i + 1}.jpg" aria-pressed="false" aria-label="${id === 'print' ? ['Good print', 'Under-extrusion', 'Layer shift', 'Blobs', 'Stringing', 'Drawn sample'][i] : 'Sample ' + (i + 1)}"><img src="try/${id}-${i + 1}.jpg" alt="" width="104" height="78" loading="lazy"></button>`).join('');
 </script>
-<script src="lab.js"></script>
+<script src="lab.js?v=2"></script>
 </body>
 </html>
