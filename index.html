@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Md Elias Hossen</title>
-<meta name="claude:search" content="Academic website of Md Elias Hossen, mechanical engineer and Ph.D. student in Micro and Nanoscale Engineering at Louisiana Tech University. Ivory, navy and gold editorial design with an interactive 3D model of a cut concrete core with silica nanoparticles. Covers his nanoparticle concrete research, conference papers, projects you can try in the browser, robotics work, industrial energy assessments, CV and contact details.">
+<meta name="claude:search" content="Academic website of Md Elias Hossen, mechanical engineer and Ph.D. student in Micro and Nanoscale Engineering at Louisiana Tech University. Ivory, navy and gold editorial design with an interactive 3D model of a cut concrete core with silica nanoparticles. Covers his nanoparticle concrete research, five conference papers with abstracts, projects you can try in the browser, robotics work, industrial energy assessments, CV and contact details.">
 <meta name="description" content="Md Elias Hossen, mechanical engineer and Ph.D. student at Louisiana Tech University. Nanoparticle-enhanced concrete, machine vision, robotics and industrial energy assessment.">
 <meta name="theme-color" content="#F7F6F2">
 <link rel="icon" href="favicon.png">
@@ -32,8 +32,8 @@ section{padding:clamp(72px,9vw,128px) 0}
 .btn.ghost{background:none;color:var(--navy);border-color:var(--gold)}.btn.ghost:hover{background:var(--gold);color:var(--navy)}
 .note{font-size:13px;line-height:1.45;color:var(--soft)}
 .shot{margin:0}.shot img{display:block;width:100%;height:auto}
-.shot.framed{position:relative;isolation:isolate}.shot.framed::after{content:"";position:absolute;inset:14px -14px -14px 14px;border:1px solid var(--gold);z-index:-1}
-.shot figcaption{margin-top:24px}
+.frame{display:block;position:relative;isolation:isolate}.frame::after{content:"";position:absolute;inset:14px -14px -14px 14px;border:1px solid var(--gold);z-index:-1}
+.shot figcaption{margin-top:28px}
 /* depth on hover, only for a mouse, never with reduced motion */
 .tilt{transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s;transform-style:preserve-3d;will-change:transform}
 .js .rv{opacity:0;transform:translateY(18px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}.js .rv.seen{opacity:1;transform:none}
@@ -60,7 +60,7 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
 .hero{padding:clamp(32px,5vw,64px) 0 clamp(56px,7vw,96px)}
 .hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:24px clamp(24px,4vw,64px);align-items:center}
 .face{display:block;width:112px;height:112px!important;border-radius:50%;object-fit:cover;object-position:50% 8%;background:var(--mist);box-shadow:0 0 0 1px var(--gold),0 0 0 6px var(--ivory),0 0 0 7px var(--rule);margin-bottom:28px}
-.role{font-size:16px;line-height:1.5;color:var(--soft);margin-bottom:10px}
+.role{font-size:16px;line-height:1.5;color:var(--soft);margin-bottom:20px}
 h1{font-size:clamp(52px,7.4vw,104px);line-height:.95;font-weight:450;letter-spacing:-.025em;margin:0 0 24px}
 h1 em{font-style:normal;color:var(--goldink)}
 .lede{font-size:clamp(19px,1.8vw,22px);line-height:1.5;max-width:30em;margin-bottom:32px}
@@ -82,10 +82,10 @@ h1 em{font-style:normal;color:var(--goldink)}
   <div class="in">
     <div class="rv">
       <img class="face" src="img/face.webp" width="112" height="112" alt="Portrait of Md Elias Hossen in a navy suit and burgundy tie">
-      <p class="role">Ph.D. student in Micro and Nanoscale Engineering<br>Louisiana Tech University</p>
+      <p class="role">Graduate research assistant and Ph.D. student in<br>Micro and Nanoscale Engineering, Louisiana Tech University</p>
       <h1>Md Elias <em>Hossen</em></h1>
       <p class="lede">Mechanical engineer. I study how nanoparticles can make concrete stronger and help it last longer.</p>
-      <div class="btns"><a class="btn" href="lab.html">Try my projects</a><a class="btn ghost" href="https://drive.google.com/file/d/18VyaEWbr1M9BihIn3HKJjPMnrpGMRj2i/view?usp=sharing">Download CV</a></div>
+      <div class="btns"><a class="btn" href="lab.html">Try my projects</a><a class="btn ghost" href="https://nirobelias.github.io/Md_Elias_Hossen_Resume.pdf">Download CV</a></div>
     </div>
     <figure class="stage rv">
       <div id="core" role="img" aria-label="3D model of a concrete core sample, cut open to show stone and pores, with silica nanoparticles drifting into the cut faces"><img src="img/core.webp" width="620" height="640" alt=""></div>
@@ -108,7 +108,7 @@ h1 em{font-style:normal;color:var(--goldink)}
   <div class="rv"><p class="kicker">Who I am</p><h2>About</h2></div>
   <div class="rv">
     <p class="big">I am a mechanical engineer and a Ph.D. student in Micro and Nanoscale Engineering at Louisiana Tech University, where I work on cement-based materials.</p>
-    <p>At the university’s Industrial Assessment Center I visit factories and recommend ways to cut wasted energy, and I serve as assessment lead and safety lead. Before Louisiana, I worked in research and development at Robo Tech Valley in Dhaka, designing robots. My conference papers are about machines that see.</p>
+    <p>At the university’s Industrial Assessment Center I visit factories and recommend ways to cut wasted energy, and I serve as assessment lead and safety lead. Before Louisiana, I worked in research and development at Robo Tech Valley in Dhaka, designing robots. My conference papers use machine learning, from reading number plates to spotting rice disease in the field.</p>
     <dl class="facts">
       <div><dt>Now</dt><dd>Ph.D. student and graduate research assistant, Louisiana Tech</dd></div>
       <div><dt>Degree</dt><dd>B.Sc. in Mechanical Engineering, RUET, 2022</dd></div>
@@ -130,7 +130,7 @@ h1 em{font-style:normal;color:var(--goldink)}
     <p>In progress since March 2024.</p>
   </div>
   <figure class="shot framed rv">
-    <img src="img/concrete.jpg" width="1600" height="900" alt="Polished section of concrete under a microscope, with stone aggregate, small pores and a hairline crack that stops where glowing nanoparticles pack the cement paste" loading="lazy">
+    <span class="frame"><img src="img/concrete.jpg" width="1600" height="900" alt="Polished section of concrete under a microscope, with stone aggregate, small pores and a hairline crack that stops where glowing nanoparticles pack the cement paste" loading="lazy"></span>
     <figcaption class="note">Illustration made with Gemini. It shows the idea, not measured data.</figcaption>
   </figure>
 </div></section>
@@ -145,13 +145,16 @@ h1 em{font-style:normal;color:var(--goldink)}
 .card h3{font-size:clamp(21px,2vw,25px)}.card h3 a{color:var(--navy);text-decoration:none;background:linear-gradient(var(--gold),var(--gold)) 0 100%/0 1px no-repeat;transition:background-size .35s}.card h3 a:hover{background-size:100% 1px}
 .card p{margin:0 0 10px}.who{font-size:15px;color:var(--soft)}.who b{color:var(--navy);font-weight:650}
 .card aside{font-size:15px;line-height:1.5;color:var(--soft)}
+.card.pic{grid-template-columns:minmax(0,1.6fr) minmax(0,5.2fr) minmax(0,4fr)}
+.card figure{margin:0 0 16px}.card figure img{display:block;width:100%;height:auto;border:1px solid var(--rule)}.card figcaption{margin-top:8px}
+.card summary{display:inline-flex;align-items:center;min-height:44px;font-weight:600;color:var(--slate);cursor:pointer;text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:1.5px;text-underline-offset:4px}.card details p{font-size:16px;line-height:1.6}
 .go{display:flex;flex-wrap:wrap;gap:0 22px}.go a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
 .card button{display:block;margin-top:14px;min-height:44px;padding:8px 16px;background:none;border:1px solid var(--gold);color:var(--navy);font:600 15px Archivo,sans-serif;cursor:pointer}.card button:hover{background:var(--gold)}
-@media(max-width:860px){#papers .head,.card{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:860px){#papers .head,.card,.card.pic{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section id="papers"><div class="in">
   <div class="head rv"><div><p class="kicker">Publications</p><h2>Conference papers</h2></div>
-  <p>Before concrete, I worked on machines that see: cameras that read plates, cars that brake for people and printers that catch their own defects. I have since rebuilt all three as open projects you can <a href="lab.html">try in your browser</a>.</p></div>
+  <p>My two 2026 papers ask how far machine learning results can be trusted: on photos of rice from real fields, and on patient data for stroke. The earlier three are about machines that see. I have rebuilt those as open projects you can <a href="lab.html">try in your browser</a>.</p></div>
   <ol id="list"></ol>
   <p><a href="https://www.researchgate.net/profile/Md-Elias-Hossen/research">All of my work on ResearchGate</a></p>
 </div></section>
@@ -170,7 +173,7 @@ h1 em{font-style:normal;color:var(--goldink)}
 </style>
 <section id="projects"><div class="in">
   <div class="rv"><p class="kicker">Projects</p><h2>Try them in your browser</h2>
-  <p>Each paper now has an open version with its code on GitHub. The models run on your own device, so nothing you upload leaves it.</p></div>
+  <p>My three earlier papers each have an open version with its code on GitHub. The models run on your own device, so nothing you upload leaves it.</p></div>
   <div class="trio">
     <a class="pcard tilt rv" href="lab.html#car"><img src="try/car-cover.jpg" width="640" height="400" alt="" loading="lazy"><div><h3>Will the car stop in time?</h3><p>Set the speed, the road and the delay, then watch the car brake for a pedestrian.</p><span class="arrow">Drive the car</span></div></a>
     <a class="pcard tilt rv" href="lab.html#plates"><img src="try/anpr-cover.jpg" width="640" height="400" alt="" loading="lazy"><div><h3>Read a Bangla number plate</h3><p>Pick a picture or make a plate, and two networks find it and read it.</p><span class="arrow">Read a plate</span></div></a>
@@ -236,7 +239,7 @@ h1 em{font-style:normal;color:var(--goldink)}
 @media(max-width:480px){#cv dl div{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section id="cv"><div class="in">
-  <div class="top rv"><div><p class="kicker">Curriculum vitae</p><h2>Education and experience</h2></div><a class="btn ghost" href="https://drive.google.com/file/d/18VyaEWbr1M9BihIn3HKJjPMnrpGMRj2i/view?usp=sharing">Download CV</a></div>
+  <div class="top rv"><div><p class="kicker">Curriculum vitae</p><h2>Education and experience</h2></div><a class="btn ghost" href="https://nirobelias.github.io/Md_Elias_Hossen_Resume.pdf">Download CV</a></div>
   <div class="two rv" id="background"><div>
       <h3 class="sub">Education and work</h3>
       <dl>
@@ -245,6 +248,8 @@ h1 em{font-style:normal;color:var(--goldink)}
         <div><dt>2023 to 2024</dt><dd><h3>Mechanical engineer, research and development</h3><p>Robo Tech Valley, Dhaka, Bangladesh</p></dd></div>
         <div><dt>2021</dt><dd><h3>Industrial trainee</h3><p>Kodda 150 MW Power Plant, Gazipur, Bangladesh</p></dd></div>
         <div><dt>2017 to 2022</dt><dd><h3>B.Sc. in Mechanical Engineering</h3><p>Rajshahi University of Engineering &amp; Technology (RUET), Bangladesh</p></dd></div>
+        <div><dt>2020 to 2022</dt><dd><h3>Project assistant, IoT-based security and surveillance system</h3><p>Supervised by Professor Dr. Md. Rokunuzzaman</p></dd></div>
+        <div><dt>2014 to 2016</dt><dd><h3>Higher Secondary Certificate, Science</h3><p>Cantonment College, Jashore, Bangladesh</p></dd></div>
       </dl>
     </div>
     <div>
@@ -254,8 +259,13 @@ h1 em{font-style:normal;color:var(--goldink)}
         <div><dt>PE exam</dt><dd><h3>Passed, HVAC and Refrigeration</h3><p>NCEES. I am not yet a licensed P.E.</p></dd></div>
         <div><dt>Data</dt><dd><h3>Google Data Analytics Professional Certificate</h3><p>Completed August 2023</p></dd></div>
       </dl>
-      <h3 class="sub" style="margin-top:40px">Tools</h3>
-      <p>Autodesk Fusion 360, finite element analysis, Python, SQL, machine learning, deep learning, computer vision, Adobe Illustrator and Microsoft Office.</p>
+      <h3 class="sub" style="margin-top:40px">Skills</h3>
+      <dl>
+        <div><dt>Mechanical</dt><dd><p>Fusion 360, finite element analysis, robotics and mechanisms, prototyping and fabrication</p></dd></div>
+        <div><dt>AI and data</dt><dd><p>Python, SQL, machine learning, deep learning, computer vision</p></dd></div>
+        <div><dt>Materials</dt><dd><p>Materials research and testing, industrial energy assessments</p></dd></div>
+        <div><dt>Reports</dt><dd><p>Adobe Illustrator, Microsoft Office</p></dd></div>
+      </dl>
     </div>
   </div>
 </div></section>
@@ -274,7 +284,7 @@ footer .row a{display:inline-flex;align-items:center;min-height:44px}footer .row
   <p>I welcome collaboration on engineering research, advanced materials, mechanical design and industrial energy efficiency.</p>
   <p class="big"><a href="mailto:meh099@latech.edu">meh099@latech.edu</a></p>
   <p>or <a href="mailto:eliashossennirob@gmail.com">eliashossennirob@gmail.com</a></p>
-  <div class="row"><a href="https://www.linkedin.com/in/nirobelias/">LinkedIn</a><a href="https://www.researchgate.net/profile/Md-Elias-Hossen">ResearchGate</a><a href="https://github.com/Nirobelias">GitHub</a><a href="https://dev.to/nirobelias">Dev.to</a><span>Ruston, Louisiana</span></div>
+  <div class="row"><a href="https://www.linkedin.com/in/eliashossen/">LinkedIn</a><a href="https://www.researchgate.net/profile/Md-Elias-Hossen">ResearchGate</a><a href="https://github.com/Nirobelias">GitHub</a><a href="https://dev.to/nirobelias">Dev.to</a><span>Ruston, Louisiana</span></div>
 </div></footer>
 
 <script>
@@ -283,6 +293,18 @@ document.documentElement.classList.add('js');
 const $=i=>document.getElementById(i), RG='https://www.researchgate.net/publication/';
 const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const papers=[
+ {y:2026,t:"From Laboratory to Field: Improving Rice Disease Diagnosis with Attention-Consistent Vision Transformers",u:RG+"419904267_From_Laboratory_to_Field_Improving_Rice_Disease_Diagnosis_with_Attention-Consistent_Vision_Transformers",
+  a:["Jannatul Ferdous Lopa", "Rabeya Khan", "Md Elias Hossen", "Md Farhan Sadik", "Ariq Arko", "Samin Yaser", "Apurbo Biswas", "A S M Ahsanul Sarkar Akib"],
+  v:"13th International Conference on Informatics, Electronics & Vision (ICIEV) and 8th International Conference on Imaging, Vision & Pattern Recognition (IVPR), Kyushu Institute of Technology, Kitakyushu, Japan",
+  d:"A model trained on lab photos of rice leaves reached only 31.58% accuracy on photos from real fields. Fine-tuning it on 1,210 field images raised that to about 83%.",
+  f:{s:"img/paper-rice.webp",w:906,h:668,alt:"Rice leaf photos with heatmaps showing where the model looks, on lab and field images",c:"Where the model looks: on the leaf in lab photos (middle), scattered in field photos (bottom)."},
+  ab:"Rice disease classifiers are usually trained and tested on close-up leaf images taken under controlled conditions, yet they are meant to be used on smartphone photographs taken in the field. How much accuracy and explanation quality Vision Transformers (ViTs) lose under this lab-to-field shift has rarely been measured. We study this question on a benchmark built from a public lab-style dataset and a public field dataset that share three disease classes and a healthy class. A data-efficient image transformer (DeiT) trained on lab images reaches 87.60% accuracy on lab images but only 31.58% on field images, and the faithfulness of its attention explanations falls at the same time, with the insertion area under the curve (AUC) dropping from 0.82 to 0.49 on 200 images per domain. We propose an attention-consistency regularizer that asks the attention maps of a normal view and a field-like view of the same training image to agree; without any field image, it raises field accuracy to 36.22%, and an ablation shows that this gain comes mainly from mixing the two views rather than from the consistency term itself. Finetuning on 1,210 labeled field images brings field accuracy to about 83%, and the regularized model keeps more of its lab accuracy after finetuning. These results show that agricultural vision models should be evaluated on field images for both accuracy and explanation faithfulness, and that a small labeled field set closes most of the gap."},
+ {y:2026,t:"Optimizing Stroke Risk Prediction: A Machine Learning Pipeline Combining ROS-Balanced Ensembles and XAI",u:RG+"419904266_Optimizing_Stroke_Risk_Prediction_A_Machine_Learning_Pipeline_Combining_ROS-Balanced_Ensembles_and_XAI",
+  a:["Raduana Khawla", "Md Elias Hossen", "A S M Ahsanul Sarkar Akib", "Mohammad Ahanaf Faiyaz", "Nusrat Jahan Trisna"],
+  v:"13th International Conference on Informatics, Electronics & Vision (ICIEV) and 8th International Conference on Imaging, Vision & Pattern Recognition (IVPR), Kyushu Institute of Technology, Kitakyushu, Japan",
+  d:"A stroke classification pipeline tested on two public datasets, with SHAP and LIME explaining its predictions. It also shows how oversampling before splitting the data makes results look better than they are.",
+  f:{s:"img/paper-stroke.webp",w:1100,h:1024,alt:"SHAP summary plot of the stroke model, with age as the most influential feature",c:"What drives the predictions: each dot is a patient, and age has the largest effect."},
+  ab:"Stroke’s high death and permanent disability rates make it a major worldwide health burden. Consequently, early detection of risks plays a key role in making interventions and formulating preventative measures. In this work, we design an interpretable ML pipeline for classification of stroke risk cases using ensemble learning with XAI and evaluate our pipeline using two public datasets (SPD and SDP). To avoid information leakage, each dataset was first split into stratified training and test sets, and all preprocessing steps, including random oversampling (ROS), were fitted on the training data only. Ten machine learning models were tuned with nested cross-validation, and a weighted soft-voting ensemble of Random Forest, ExtraTrees and XGBoost was built from them. On the SPD test set, where only 4.87% of patients had a stroke, the ensemble reached a ROC-AUC of 81.10% and a sensitivity of 46.00% at 89.61% specificity. On SDP, its ROC-AUC was 84.56%. The ensemble did not outperform the best single model on either dataset. We also found that applying ROS before splitting the data, as is common in earlier work, raised the SPD ROC-AUC to 97.54%, a result that does not hold for unseen patients. SHAP and LIME both showed that age drove most predictions on SPD, while hypertension, heart disease and diabetes were the main factors on SDP. Since both datasets are cross-sectional, the models identify existing stroke cases rather than predict future strokes, and validation on longitudinal clinical data is still needed."},
  {y:2025,k:['plates','bangla-anpr'],t:'Automatic Real Time Vehicle (Any Type of) Number Plate Recognition',u:RG+'397884848_AUTOMATIC_REAL_TIME_VEHICLE_ANY_TYPE_OF_NUMBER_PLATE_RECOGNITION',
   a:['Md. Maruf Prodhan','Md. Elias Hossen','Jannatul Tasnim','Shuvendhu Malakar','Md. Rokunuzzaman'],
   v:'8th International Conference on Mechanical Engineering and Renewable Energy (ICMERE 2025), Chattogram, Bangladesh',
@@ -295,7 +317,7 @@ const papers=[
   a:['Ashraful Islam','Kazi Shakhaowat Hossain Mony','Shahajada Mahmudul Hasan','Md. Elias Hossen'],
   v:'International Conference on Mechanical, Industrial and Materials Engineering (ICMIME 2022), RUET, Rajshahi, Bangladesh',
   d:'A 3D printer you can watch from anywhere, with a deep neural network that looks for surface defects on printed parts.'}];
-$('list').innerHTML=papers.map((p,i)=>`<li class="card tilt rv"><time>${p.y}</time><div><h3><a href="${p.u}">${p.t}</a></h3><p>${p.d}</p><p class="who">${p.a.map(n=>/Elias/.test(n)?`<b>${n}</b>`:n).join(', ')}</p><p class="go"><a href="lab.html#${p.k[0]}">Try it</a><a href="https://github.com/Nirobelias/${p.k[1]}">Code</a></p></div><aside>${p.v}<button type="button" data-i="${i}">Copy citation</button></aside></li>`).join('');
+$('list').innerHTML=papers.map((p,i)=>`<li class="card ${p.f?'pic':'tilt'} rv"><time>${p.y}</time><div><h3><a href="${p.u}">${p.t}</a></h3><p>${p.d}</p><p class="who">${p.a.map(n=>/Elias/.test(n)?`<b>${n}</b>`:n).join(', ')}</p>${p.ab?`<details><summary>Read the abstract</summary><p>${p.ab}</p></details>`:''}${p.k?`<p class="go"><a href="lab.html#${p.k[0]}">Try it</a><a href="https://github.com/Nirobelias/${p.k[1]}">Code</a></p>`:''}</div><aside>${p.f?`<figure><img src="${p.f.s}" width="${p.f.w}" height="${p.f.h}" alt="${p.f.alt}" loading="lazy"><figcaption class="note">${p.f.c}</figcaption></figure>`:''}${p.v}<button type="button" data-i="${i}">Copy citation</button></aside></li>`).join('');
 $('list').addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;const p=papers[b.dataset.i];
  try{await navigator.clipboard.writeText(`${p.a.join(', ')}. "${p.t}." ${p.v}, ${p.y}.`);b.textContent='Citation copied'}catch{b.textContent='Could not copy'}
  setTimeout(()=>b.textContent='Copy citation',2200)});
