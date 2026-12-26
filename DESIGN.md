@@ -20,9 +20,12 @@ The look of this site, so new pages match it.
 - Archivo for body text, 17px with 1.65 line height, 64 characters wide at most. Notes are 13px.
 
 ## Layout
-- Content is 1220px wide at most, on asymmetric two-column grids that become one column under 860px.
-- Square corners. Shadows appear only on hover.
+- The home page opens with the name across the full width and the 3D core rising in front of it.
+- Content is 1220px wide at most, on asymmetric two-column grids that become one column under 860px. Large pictures run to the screen edge.
+- Headings stand alone, with no small label above them.
+- Square corners, thin rules instead of boxes, no shadows.
+- Motion: the name appears once on load. Pictures in links zoom slightly on hover. Nothing moves when the visitor prefers reduced motion.
 
 ## Pictures
-- The 3D concrete core is the one showpiece.
+- The 3D concrete core is the one showpiece. `img/core-cut.webp` is its still image.
 - Illustrations are labelled as illustrations. Figures from papers carry a caption that says what they show.
