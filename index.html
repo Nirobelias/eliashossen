@@ -4,70 +4,200 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Md Elias Hossen</title>
-<meta name="claude:search" content="Academic website of Md Elias Hossen, mechanical engineer and Ph.D. student in Micro and Nanoscale Engineering at Louisiana Tech University. Ivory, navy and gold editorial design with an interactive 3D model of a cut concrete core with silica nanoparticles. Covers his nanoparticle concrete research, five conference papers with abstracts, projects you can try in the browser, robotics work, industrial energy assessments, CV and contact details.">
+<meta name="claude:search" content="Academic website of Md Elias Hossen, mechanical engineer and Ph.D. student in Micro and Nanoscale Engineering at Louisiana Tech University. Bold cobalt blue and hi-vis yellow design with oversized type with an interactive 3D model of a cut concrete core with silica nanoparticles. Covers his nanoparticle concrete research, five conference papers with abstracts, projects you can try in the browser, robotics work, industrial energy assessments, CV and contact details.">
 <meta name="description" content="Md Elias Hossen, mechanical engineer and Ph.D. student at Louisiana Tech University. Nanoparticle-enhanced concrete, machine vision, robotics and industrial energy assessment.">
-<meta name="theme-color" content="#F7F6F2">
+<meta name="theme-color" content="#1D3BF2">
 <link rel="icon" href="favicon.png">
-<link rel="preload" href="newsreader.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="archivo.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-@font-face{font-family:Newsreader;src:url(newsreader.woff2) format('woff2');font-weight:200 800;font-display:swap}
 @font-face{font-family:Archivo;src:url(archivo.woff2) format('woff2');font-weight:100 900;font-stretch:62% 125%;font-display:swap}
-:root{--ivory:#F7F6F2;--navy:#101C2C;--gold:#B69A67;--goldink:#7a6136;--slate:#253D50;--mist:#DCE3E8;--char:#20252B;--soft:#535d68;--rule:#d9d6cc;color-scheme:light}
+:root{--paper:#FDFDFF;--concrete:#E9EDF0;--navy:#0A1230;--ink:#1E2732;--soft:#4F5B68;--rule:#D3DAE0;--blue:#1D3BF2;--blue-lit:#FFD21F;--yellow:#FFD21F;--pale:#DDE6FF;
+--s1:8px;--s2:16px;--s3:24px;--s4:40px;--s5:64px;--sec:clamp(80px,10vw,144px);--gut:clamp(20px,4vw,44px);--gap:clamp(32px,5vw,80px);
+--out:cubic-bezier(.23,1,.32,1);color-scheme:light}
 *{box-sizing:border-box;min-width:0}
-img{max-width:100%;height:auto}
-html{scroll-behavior:smooth;scroll-padding-top:76px;background:var(--ivory)}
-body{margin:0;background:var(--ivory);color:var(--char);font:17px/1.65 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Newsreader,Georgia,serif;font-optical-sizing:auto;font-weight:500;color:var(--navy);text-wrap:balance;letter-spacing:-.012em}
-h2{font-size:clamp(34px,4.4vw,56px);line-height:1.05;margin:0 0 22px}
-h3{font-size:22px;line-height:1.25;margin:0 0 6px}
-p{margin:0 0 16px;max-width:64ch}
-a{color:var(--slate);text-decoration-color:var(--gold);text-decoration-thickness:1.5px;text-underline-offset:4px}
-a:hover{color:var(--navy)}
-:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
-.in{max-width:1220px;margin:auto;padding:0 clamp(20px,4vw,44px)}
-section{padding:clamp(80px,10vw,152px) 0}
-.btn{display:inline-flex;align-items:center;min-height:48px;padding:10px 22px;background:var(--navy);color:var(--ivory);font-weight:600;font-size:16px;text-decoration:none;border:1px solid var(--navy);transition:background .25s,color .25s}
-.btn:hover{background:var(--slate);color:#fff}
-.btn.ghost{background:none;color:var(--navy);border-color:var(--gold)}.btn.ghost:hover{background:var(--gold);color:var(--navy)}
-.note{font-size:13px;line-height:1.45;color:var(--soft)}
-.shot{margin:0}.shot img{display:block;width:100%;height:auto}
-.js .rv{opacity:0;transition:opacity .8s ease}.js .rv.seen{opacity:1}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .rv{opacity:1;transition:none}}
+img{display:block;max-width:100%;height:auto}
+html{scroll-behavior:smooth;scroll-padding-top:64px;background:var(--paper);overflow-x:clip}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{color:var(--navy);text-wrap:balance;overflow-wrap:break-word;margin:0}
+h2{font-size:clamp(42px,6.6vw,96px);line-height:.98;font-weight:750;font-stretch:112%;letter-spacing:-.04em;margin-bottom:var(--s3)}
+h3{font-size:clamp(20px,1.8vw,23px);line-height:1.24;font-weight:680;letter-spacing:-.014em}
+h4{font-size:17px;line-height:1.4;font-weight:600}
+p{margin:0 0 var(--s2);max-width:62ch}
+figure,dl,dd,ol,ul{margin:0;padding:0}ol,ul{list-style:none}
+a{color:var(--blue);text-decoration-thickness:1px;text-underline-offset:4px}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.in{max-width:1240px;margin:auto;padding:0 var(--gut)}
+section{padding:var(--sec) 0}
+.btn{display:inline-flex;align-items:center;min-height:54px;padding:10px 28px;border:2px solid var(--navy);border-radius:99px;background:var(--navy);color:var(--paper);font-weight:680;font-size:17px;text-decoration:none;transition:background-color .15s ease,border-color .15s ease,transform .16s var(--out)}
+.btn.ghost{background:none;color:var(--navy);border-color:#8A97A5}
+.btn:active,.card button:active{transform:scale(.97)}
+.note{font-size:14px;line-height:1.45;color:var(--soft)}
+.dark{background:var(--navy);color:#CBD5E0}.dark h2,.dark h3{color:var(--paper)}.dark a{color:var(--paper)}.dark .note{color:#A9B7C6}
+.dark :focus-visible,.dark:focus-visible{outline-color:var(--blue-lit)}
+.skip{position:absolute;left:var(--s2);top:-80px;z-index:20;padding:12px 18px;background:var(--navy);color:var(--paper)}.skip:focus{top:var(--s1)}
+@media(hover:hover) and (pointer:fine){a:hover{text-decoration-thickness:2px}.btn:hover{background:var(--blue);border-color:var(--blue);color:var(--paper)}.btn.ghost:hover{background:var(--concrete);border-color:var(--navy);color:var(--navy)}}
+
+nav{position:sticky;top:0;z-index:10;background:var(--blue);color:#fff}nav :focus-visible,.hero :focus-visible{outline-color:var(--yellow)}
+nav .in{display:flex;align-items:center;gap:var(--s2);min-height:64px}
+.brand{display:inline-flex;align-items:center;min-height:44px;font-size:17px;font-weight:650;letter-spacing:-.01em;color:var(--paper);text-decoration:none;margin-right:auto;white-space:nowrap}
+nav ul{display:flex;gap:26px}
+nav ul a{display:inline-flex;align-items:center;min-height:44px;color:#E3E8FF;text-decoration:none;font-size:16px;font-weight:550}
+nav ul a[aria-current]{color:var(--yellow);text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:8px}
+@media(hover:hover) and (pointer:fine){nav ul a:hover{color:var(--yellow)}}
+.menu{display:none;align-items:center;min-height:44px;padding:0 var(--s2);background:none;border:2px solid var(--paper);border-radius:99px;color:var(--paper);font:600 16px Archivo,sans-serif;cursor:pointer}
+@media(max-width:920px){
+ .menu{display:inline-flex}
+ nav ul{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;gap:0;padding:var(--s1) var(--gut) var(--s3);background:var(--blue)}
+ nav.open ul{display:flex;transition:opacity .2s var(--out),transform .2s var(--out)}
+ @starting-style{nav.open ul{opacity:0;transform:translateY(-8px)}}
+ nav ul a{min-height:48px;font-size:18px;width:100%}
+}
+
+.hero{background:var(--blue);color:#E3E8FF;padding:var(--s2) 0 var(--s5);overflow:clip}
+h1{font-size:min(9.7vw,126px);line-height:.9;font-weight:850;font-stretch:118%;letter-spacing:-.055em;color:var(--paper);white-space:nowrap;margin:0 0 0 -.045em;padding-bottom:.08em}
+h1 span{display:inline-block}
+.hero .open{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:0 var(--gap);align-items:center}
+.lede{font-size:clamp(26px,2.9vw,42px);line-height:1.14;font-weight:620;letter-spacing:-.026em;color:var(--paper);max-width:15em;text-wrap:balance;margin-bottom:var(--s3)}
+.role{font-size:18px;max-width:40ch;margin-bottom:var(--s4)}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.hero .btn{background:var(--yellow);border-color:var(--yellow);color:var(--navy)}.hero .btn.ghost{background:none;border-color:var(--paper);color:var(--paper)}
+@media(hover:hover) and (pointer:fine){.hero .btn:hover{background:var(--paper);border-color:var(--paper);color:var(--navy)}}
+.stage{margin-top:-12px}
+#core{position:relative;aspect-ratio:1/1.03;width:100%;max-width:640px;margin:0 auto;touch-action:pan-y;cursor:grab}#core.held{cursor:grabbing}
+#core img,#core canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+#core canvas{opacity:0;transition:opacity .5s ease}#core.live canvas{opacity:1}#core.live img{opacity:0;transition:opacity .5s ease .1s}
+.hero figcaption{max-width:34em;margin:0 auto;text-align:center;text-wrap:balance;color:#E3E8FF}
+@media(prefers-reduced-motion:no-preference){
+ .js h1 span{animation:up .8s var(--out) both}.js h1 span+span{animation-delay:.07s}.js h1 span+span+span{animation-delay:.14s}
+ .js .stage{animation:lift 1s var(--out) .15s both}
+ @keyframes up{from{opacity:0;transform:translateY(45%)}}
+ @keyframes lift{from{opacity:0;transform:translateY(60px) scale(.94)}}
+}
+@media(max-width:920px){.hero .open{grid-template-columns:minmax(0,1fr)}h1{font-size:min(21vw,190px);line-height:.86;white-space:normal}.stage{order:-1;width:100%;max-width:500px;justify-self:center;margin:0 auto var(--s4)}}
+
+#about{background:var(--yellow);color:var(--navy);padding:var(--s5) 0 0}
+#about .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:var(--s4) var(--gap);align-items:end}
+.me{width:100%;max-width:540px}.words{align-self:center;padding-bottom:var(--s5)}
+.big{font-size:clamp(25px,2.7vw,38px);line-height:1.18;font-weight:640;letter-spacing:-.024em;color:var(--navy);max-width:20em;margin-bottom:var(--s3)}
+@media(max-width:920px){#about .in{grid-template-columns:minmax(0,1fr)}.words{order:-1;padding-bottom:0}.me{max-width:340px;margin:auto}}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s3);margin-top:var(--s4);padding-top:var(--s3);border-top:3px solid var(--navy)}
+.facts dt{font-weight:700;font-size:18px}.facts dd{font-size:16px;line-height:1.45}
+@media(max-width:640px){.facts{grid-template-columns:minmax(0,1fr);gap:var(--s2)}}
+
+#research{padding:0;background:#0A0E18;color:#E8ECF2}
+#research h2{color:var(--paper);margin-bottom:var(--s3)}#research p{font-size:clamp(18px,1.6vw,22px);line-height:1.5;max-width:30em}#research .since{color:var(--yellow)}
+#story{position:relative;display:block;width:100%;height:70svh}
+.steps{padding-top:var(--s5);padding-bottom:var(--s5);display:grid;gap:var(--s5)}
+#research .note{color:#C4CCDA;font-size:14px}
+.tell .hold{position:sticky;top:64px;height:calc(100svh - 64px);overflow:clip}
+.tell #story{position:absolute;inset:0;height:100%}
+.tell .hold::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,14,24,.88),rgba(10,14,24,.5) 34%,rgba(10,14,24,0) 62%)}
+.tell .steps{position:absolute;z-index:1;inset:0;margin:auto;width:100%;padding-top:0;padding-bottom:0;align-items:center}
+.tell .step{grid-area:1/1;max-width:640px;opacity:0;visibility:hidden;transform:translateY(28px);transition:opacity .25s ease,transform .45s var(--out),visibility 0s .25s}
+.tell .step.on{opacity:1;visibility:visible;transform:none;transition-delay:.12s,.12s,0s}
+.tell{height:380svh}
+#research .hold>.note{position:absolute;z-index:1;right:var(--gut);bottom:14px;margin:0}
+#research:not(.tell) .hold>.note{position:static;padding:var(--s1) var(--gut)}
+@media(max-width:920px){.tell .hold::after{background:linear-gradient(0deg,rgba(10,14,24,.96) 30%,rgba(10,14,24,.7) 52%,rgba(10,14,24,0) 74%)}.tell .steps{align-items:end;padding-bottom:72px}#research h2{font-size:clamp(36px,9.6vw,64px)}}
+
+/* scroll-driven motion: pictures and big words settle into place as they come up the screen */
+@media(prefers-reduced-motion:no-preference){@supports(animation-timeline:view()){
+ @keyframes settle{from{transform:scale(1.28)}}
+ @keyframes fromleft{from{transform:translateX(-38%)}}
+ @keyframes fromright{from{transform:translateX(9%)}}
+ @keyframes risein{from{transform:translateY(26%)}}
+ @keyframes pop{from{transform:scale(.7) rotate(-9deg)}}
+ #about{overflow:clip}.checks{overflow:clip}
+ .me{animation:risein linear both;animation-timeline:view();animation-range:entry 0% cover 40%}
+ .demo i{animation:none}.demo img{animation:settle linear both;animation-timeline:view();animation-range:entry 0% cover 60%}
+ .checks b{animation:fromleft var(--out) both;animation-timeline:view();animation-range:entry 0% cover 34%}
+ .sayto h2,#projects h2{animation:fromright var(--out) both;animation-timeline:view();animation-range:entry 0% cover 34%}
+ #papers,#projects,#cv,#machines,#industry{overflow:clip}
+ .build img,.split img{animation:pop linear both;animation-timeline:view();animation-range:entry 0% cover 45%}
+}}
+.since{font-weight:680;color:var(--navy);margin:0}
+@media(max-width:920px){#research figure{position:relative;inset:auto}#research img{height:auto;aspect-ratio:4/3}#research figure::after{display:none}#research figcaption{position:static;padding:var(--s1) var(--gut)}#research .in{min-height:0}}
+
+.sayto{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:var(--s2) var(--gap);align-items:end;margin-bottom:var(--s5)}.sayto h2{margin:0}.sayto p{margin:0;font-size:18px}
+.card time{display:block;font-size:20px;line-height:1.45;font-weight:750;font-variant-numeric:tabular-nums;color:var(--blue)}
+.card:not(.pic){display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:var(--s2) var(--gap);padding:var(--s4) 0;border-top:3px solid var(--navy)}
+.card:not(.pic) time{font-size:clamp(44px,6vw,84px);line-height:.95;font-weight:800;font-stretch:112%;letter-spacing:-.05em}
+.card:not(.pic) h3{font-size:clamp(23px,2.4vw,32px);line-height:1.14;letter-spacing:-.024em}
+.card h3 a{color:inherit;text-decoration:none}
+.pic{padding:clamp(24px,4.4vw,64px);margin-bottom:var(--s3);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:var(--s4) var(--gap);align-items:start}
+.pic h3{font-size:clamp(27px,3.1vw,44px);line-height:1.06;font-weight:720;letter-spacing:-.034em;margin-top:var(--s1)}
+.pic.a{background:var(--pale)}.pic.b{background:var(--navy);color:#CBD5F0;margin-bottom:var(--s5)}
+.pic.b h3,.pic.b .who b{color:var(--paper)}.pic.b time,.pic.b .go a,.pic.b button,.pic.b summary{color:var(--yellow)}.pic.b .who,.pic.b .venue,.pic.b .note{color:#B4C0E2}.pic.b :focus-visible{outline-color:var(--yellow)}
+.pic.a .who,.pic.a .venue,.pic.a .note{color:#3B4670}
+.jump{grid-column:1/-1;display:grid;gap:12px}
+.jump div{display:grid;grid-template-columns:minmax(0,1fr);gap:4px}
+.jump dt{font-size:18px;font-weight:600;color:var(--navy)}
+.jump dd{position:relative;display:flex;align-items:center;height:clamp(64px,9vw,124px);background:#C3D0FB}
+.jump dd::before{content:"";position:absolute;inset:0;background:var(--yellow);transform:scaleX(var(--v));transform-origin:0 50%;transition:transform 1.1s var(--out) .15s}
+.jump div+div dd::before{transition-delay:.4s}
+.js .jump:not(.seen) dd::before{transform:scaleX(0)}
+.jump dd b{position:relative;padding-left:.25em;color:var(--navy);font-size:clamp(36px,6.4vw,92px);line-height:1;font-weight:820;font-stretch:112%;letter-spacing:-.05em;font-variant-numeric:tabular-nums}
+.card h3{margin-bottom:var(--s2)}
+.find{font-size:19px;line-height:1.5}.card .body{max-width:800px}
+.who,.venue{font-size:16px;line-height:1.5;color:var(--soft);margin-bottom:var(--s1)}.who b{color:var(--navy);font-weight:650}
+.card figure img{width:100%;border:0;background:#fff;padding:clamp(8px,1vw,14px)}.card figcaption{margin-top:12px}
+.go{display:flex;flex-wrap:wrap;gap:0 var(--s3);margin-top:var(--s2)}
+.go a,.card button,.card summary{display:inline-flex;align-items:center;min-height:44px;color:var(--blue);font:600 16px Archivo,sans-serif;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;cursor:pointer}
+.card button{padding:0;background:none;border:0;transition:transform .16s var(--out)}
+.card summary{list-style:none}.card summary::-webkit-details-marker{display:none}
+.card details p{font-size:16px;line-height:1.62;padding-top:var(--s1)}
+.all{margin:0;padding-top:var(--s3);border-top:3px solid var(--navy);font-size:19px;font-weight:650;max-width:none}
+@media(max-width:920px){.sayto,.pic,.card:not(.pic){grid-template-columns:minmax(0,1fr)}.pic{margin-inline:calc(var(--gut)*-1);padding:var(--s4) var(--gut)}}@media(prefers-reduced-motion:reduce){.jump dd::before{transition:none!important}}
+
+#projects{background:var(--blue);color:#E3E8FF;padding-bottom:0}#projects p{font-size:18px}
+.demos{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));margin-top:var(--s5)}
+.demo{grid-column:span 6;display:flex;flex-direction:column;text-decoration:none;background:var(--navy)}
+.demo i{display:block;overflow:hidden}.demo img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s var(--out)}
+.demo>div{flex:1;display:flex;flex-direction:column;padding:var(--s4) max(var(--gut),3vw) clamp(40px,4.5vw,64px)}
+.demo h3{font-size:clamp(30px,3.3vw,48px);line-height:1;font-weight:760;font-stretch:108%;letter-spacing:-.038em;color:#fff;margin:0 0 12px}
+.demo p{margin:0 0 var(--s3);max-width:32em;color:#D5DCF2}
+.demo span{align-self:flex-start;display:inline-flex;align-items:center;min-height:50px;margin-top:auto;padding:8px 26px;border-radius:99px;background:var(--yellow);color:var(--navy);font-weight:700;transition:background-color .15s ease}
+@media(min-width:921px){.demo:first-child{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,8fr) minmax(0,5fr)}.demo:first-child img{height:100%;aspect-ratio:16/9.6}.demo:first-child>div{justify-content:center}.demo:first-child span{margin-top:var(--s1)}.demo:first-child h3{font-size:clamp(40px,4.9vw,76px)}}
+#projects .note{margin:0;padding:var(--s2) 0;font-size:14px;color:#E3E8FF}
+@media(hover:hover) and (pointer:fine){.demo:hover span{background:#fff}.demo:hover img{transform:scale(1.03)}}
+@media(max-width:920px){.demo{grid-column:1/-1}}
+
+.split h2,#machines h2{font-size:clamp(40px,5vw,72px)}.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:var(--s4) var(--gap);align-items:center}
+.split img{width:100%;aspect-ratio:3/2;object-fit:cover;object-position:50% 40%}.split figcaption{margin-top:12px}
+.checks{margin-top:var(--s5);border-bottom:3px solid var(--navy)}
+.checks li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4px var(--gap);align-items:baseline;padding:14px 0;border-top:3px solid var(--navy);font-size:19px;line-height:1.4}
+.checks b{color:var(--navy);font-size:clamp(34px,5vw,72px);line-height:1;font-weight:780;font-stretch:112%;letter-spacing:-.045em}
+@media(max-width:920px){.split{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.checks li{grid-template-columns:minmax(0,1fr)}}
+
+#industry{background:var(--yellow);color:var(--navy)}#industry .note,#industry .checks li{color:var(--navy)}#industry p{font-size:18px}
+#industry .split{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}#industry .split img{aspect-ratio:3/2;margin:-6% 0;scale:1.06}
+.melt{mask:linear-gradient(90deg,#0000,#000 12% 88%,#0000),linear-gradient(#0000,#000 12% 88%,#0000);mask-composite:intersect}
+#machines{background:var(--blue);color:#E3E8FF}#machines h2,#machines h3{color:#fff}#machines .note{color:#E3E8FF}#machines .in>div>p{font-size:18px}
+.build{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:var(--s2) var(--gap);align-items:center;margin-top:var(--s3)}
+.build:nth-child(odd){grid-template-columns:minmax(0,5fr) minmax(0,7fr)}.build:nth-child(odd)>:first-child{order:2}
+.build>img{width:100%;aspect-ratio:4/3;object-fit:cover}.build figure img{width:100%;height:auto;filter:drop-shadow(0 26px 22px rgba(6,14,80,.45))}.pair{display:grid;grid-template-columns:minmax(0,11fr) minmax(0,9fr);align-items:center}.pair img+img{margin-left:-6%;margin-top:22%}
+.build h3{font-size:clamp(32px,4.2vw,62px);line-height:1;font-weight:760;font-stretch:108%;letter-spacing:-.04em;margin-bottom:var(--s2)}.build p{margin:0;font-size:19px;line-height:1.5}#machines .build .note{margin-top:var(--s2);font-size:16px}#machines a{color:var(--yellow);font-weight:600}
+@media(max-width:920px){#industry .split{grid-template-columns:minmax(0,1fr)}#industry .split img{margin:0}.build,.build:nth-child(odd){grid-template-columns:minmax(0,1fr);margin-top:var(--s5)}.build:nth-child(odd)>:first-child{order:0}}
+
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--s2);margin-bottom:var(--s4)}.top h2{margin:0}
+.two{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:var(--s5) var(--gap)}
+#cv h2{font-size:clamp(40px,5.4vw,78px)}#cv h3{font-size:27px;letter-spacing:-.024em;margin-bottom:12px}#cv dl{border-top:3px solid var(--navy)}#cv dl div:first-child{border-top:0}#cv dl+h3{margin-top:var(--s5)}
+#cv dl div{display:grid;grid-template-columns:8.2em minmax(0,1fr);gap:4px 20px;padding:var(--s2) 0;border-top:1px solid var(--rule)}
+#cv dt{font-size:16px;line-height:1.5;font-weight:650;color:var(--blue);font-variant-numeric:tabular-nums}#cv dd p{margin:0;color:var(--soft);font-size:16px;line-height:1.5}
+@media(max-width:920px){.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){#cv dl div{grid-template-columns:minmax(0,1fr)}}
+
+footer{background:var(--yellow);color:var(--navy);padding:var(--sec) 0 var(--s4)}footer a{color:var(--navy)}footer p{font-size:18px}
+.mail{font-size:min(8.6vw,118px);line-height:1.1;font-weight:820;letter-spacing:-.055em;margin:var(--s4) 0 var(--s2);max-width:none}.mail a{text-decoration-thickness:2px;text-underline-offset:.14em}
+.links{display:flex;flex-wrap:wrap;gap:4px 28px;margin-top:var(--s5);padding-top:var(--s2);border-top:3px solid var(--navy);font-weight:600}
+.links a{display:inline-flex;align-items:center;min-height:44px}.links span{margin-left:auto;align-self:center}
+@media(max-width:480px){.links span{margin-left:0;width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn:active,.card button:active{transform:none}nav.open ul,#core img,#core canvas{transition:none!important}}
 </style>
 </head>
 <body>
-
-<style>
-nav{position:sticky;top:0;z-index:10;background:rgba(247,246,242,.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color .3s}
-nav.lined{border-bottom-color:var(--rule)}
-nav .in{display:flex;align-items:center;gap:16px;min-height:64px}
-.brand{font:600 21px/1 Newsreader,Georgia,serif;color:var(--navy);text-decoration:none;margin-right:auto}
-nav ul{display:flex;gap:4px 26px;list-style:none;margin:0;padding:0}
-nav ul a{position:relative;display:inline-flex;align-items:center;min-height:44px;color:var(--char);text-decoration:none;font-size:15px}
-nav ul a::after{content:"";position:absolute;left:0;right:0;bottom:9px;height:1px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .3s}
-nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
-.menu{display:none;min-height:44px;padding:0 14px;background:none;border:1px solid var(--rule);color:var(--navy);font:600 15px Archivo,sans-serif;cursor:pointer}
-@media(max-width:860px){
- .menu{display:inline-flex;align-items:center}
- nav ul{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;gap:0;padding:8px clamp(20px,4vw,44px) 18px;background:var(--ivory);border-bottom:1px solid var(--rule)}
- nav.open ul{display:flex} nav ul a{min-height:48px;font-size:17px}
-}
-.hero{padding:clamp(20px,3vw,40px) 0 clamp(56px,6vw,88px);overflow:clip}
-.hero .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:0 clamp(24px,4vw,64px)}
-h1{grid-column:1/-1;font-size:min(12.9vw,166px);line-height:.92;font-weight:420;letter-spacing:-.045em;margin:0 0 0 -.05em;white-space:nowrap}
-h1 em{font-style:normal;color:var(--goldink)}
-.intro{align-self:center;padding:24px 0}
-.lede{font:400 clamp(25px,2.7vw,38px)/1.22 Newsreader,Georgia,serif;letter-spacing:-.01em;color:var(--navy);margin-bottom:20px;text-wrap:balance}
-.role{font-size:17px;line-height:1.55;color:var(--soft);margin-bottom:32px}
-.btns{display:flex;flex-wrap:wrap;gap:12px}
-.stage{margin:max(-13.4vw,-176px) 0 0;position:relative;z-index:1}
-#core{position:relative;aspect-ratio:1/1.03;width:100%;max-width:700px;margin:0 auto}
-#core img,#core canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
-#core canvas{opacity:0;transition:opacity .8s}#core.live canvas{opacity:1}#core.live img{opacity:0;transition:opacity .8s .2s}
-.stage figcaption{font-size:14px;line-height:1.5;color:var(--soft);max-width:36em;margin:-8px auto 0;text-align:center}
-@media(prefers-reduced-motion:no-preference){.js h1{animation:rise 1.1s cubic-bezier(.16,.8,.24,1) both}@keyframes rise{from{opacity:0;clip-path:inset(0 0 100% 0);transform:translateY(24px)}to{opacity:1;clip-path:inset(-10% -10% -10% -10%);transform:none}}}
-@media(max-width:860px){.hero .in{grid-template-columns:minmax(0,1fr)}h1{font-size:min(23.8vw,190px);line-height:.86;white-space:normal}.stage{order:2;margin-top:-3vw;max-width:560px;width:100%;justify-self:center}.intro{order:3;padding:36px 0 0}}
-</style>
+<a class="skip" href="#main">Skip to the content</a>
 <nav aria-label="Main"><div class="in">
   <a class="brand" href="#top">Md Elias Hossen</a>
   <button class="menu" type="button" aria-expanded="false" aria-controls="links">Menu</button>
@@ -76,35 +206,25 @@ h1 em{font-style:normal;color:var(--goldink)}
 
 <header class="hero" id="top">
   <div class="in">
-    <h1>Md Elias <em>Hossen</em></h1>
-    <div class="intro">
+    <h1><span>Md</span> <span>Elias</span> <span>Hossen</span></h1>
+    <div class="open"><div>
       <p class="lede">I study how nanoparticles can make concrete stronger and help it last longer.</p>
-      <p class="role">Mechanical engineer, graduate research assistant and Ph.D. student in Micro and Nanoscale Engineering at Louisiana Tech University.</p>
-      <div class="btns"><a class="btn" href="lab.html">Try my projects</a><a class="btn ghost" href="https://nirobelias.github.io/Md_Elias_Hossen_Resume.pdf">Download CV</a></div>
+      <p class="role">Mechanical engineer and Ph.D. student in Micro and Nanoscale Engineering at Louisiana Tech University.</p>
+      <div class="btns"><a class="btn" href="https://nirobelias.github.io/Md_Elias_Hossen_Resume.pdf">Download CV</a><a class="btn ghost" href="lab.html">Try my projects</a></div>
     </div>
     <figure class="stage">
-      <div id="core" role="img" aria-label="3D model of a concrete core sample, cut open to show stone and pores, with silica nanoparticles drifting into the cut faces"><img src="img/core-cut.webp" width="1200" height="1240" alt=""></div>
-      <figcaption>A concrete core, cut open. Silica (SiO₂) nanoparticles settle into its pores and stop a hairline crack. Move your pointer to turn it.</figcaption>
-    </figure>
+      <div id="core" role="img" aria-label="3D model of a concrete core sample, cut open to show stone and pores, with glowing silica nanoparticles drifting into the cut faces"><img src="img/core-blue.webp" width="1200" height="1240" alt="" draggable="false"></div>
+      <figcaption class="note">A concrete core, cut open. Silica (SiO₂) nanoparticles settle into its pores and stop a hairline crack. Drag to spin it.</figcaption>
+    </figure></div>
   </div>
 </header>
 
-<style>
-#about{background:var(--navy);color:#d6dce3;padding-bottom:0}
-#about .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px clamp(32px,6vw,96px);align-items:end}
-#about h2{color:var(--ivory)}
-.me{display:block;width:100%;max-width:520px;height:auto}
-.words{padding-bottom:clamp(64px,8vw,120px)}
-#about .big{font:400 clamp(24px,2.7vw,36px)/1.32 Newsreader,Georgia,serif;letter-spacing:-.008em;color:var(--ivory);max-width:none;margin-bottom:26px}
-.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin:44px 0 0;padding:26px 0 0;border-top:1px solid rgba(182,154,103,.45)}
-.facts dt{font:500 15px/1.4 Archivo,sans-serif;color:var(--gold);margin-bottom:6px}.facts dd{margin:0;font-size:16px;line-height:1.5}
-@media(max-width:860px){#about .in{grid-template-columns:minmax(0,1fr)}.words{order:-1;padding-bottom:24px}.facts{grid-template-columns:minmax(0,1fr);gap:16px}.me{max-width:400px;margin:0 auto}}
-</style>
+<main id="main">
 <section id="about"><div class="in">
   <img class="me" src="portrait.webp" width="900" height="901" alt="Portrait of Md Elias Hossen in a navy suit and burgundy tie" loading="lazy">
-  <div class="words rv">
+  <div class="words">
     <h2>About</h2>
-    <p class="big">I am a mechanical engineer and a Ph.D. student in Micro and Nanoscale Engineering at Louisiana Tech University, where I work on cement-based materials.</p>
+    <p class="big">I work on cement-based materials in the lab, and on wasted energy in factories.</p>
     <p>At the university’s Industrial Assessment Center I visit factories and recommend ways to cut wasted energy, and I serve as assessment lead and safety lead. Before Louisiana, I worked in research and development at Robo Tech Valley in Dhaka, designing robots. My conference papers use machine learning, from reading number plates to spotting rice disease in the field.</p>
     <dl class="facts">
       <div><dt>Now</dt><dd>Ph.D. student and graduate research assistant, Louisiana Tech</dd></div>
@@ -114,198 +234,106 @@ h1 em{font-style:normal;color:var(--goldink)}
   </div>
 </div></section>
 
-<style>
-#research{padding:0;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:stretch}
-#research .text{align-self:center;padding:clamp(64px,8vw,120px) clamp(24px,4vw,64px) clamp(64px,8vw,120px) max(clamp(20px,4vw,44px),calc((100vw - 1220px)/2 + 44px))}
-#research .shot{position:relative;min-height:min(82vh,760px)}#research .shot img{position:absolute;inset:0;height:100%;object-fit:cover;object-position:46% 50%}
-#research figcaption{position:absolute;right:0;bottom:0;margin:0;padding:10px 16px;background:var(--ivory);max-width:none}
-#research .since{color:var(--goldink);font-weight:600}
-@media(max-width:860px){#research{grid-template-columns:minmax(0,1fr)}#research .shot{order:-1;min-height:0;aspect-ratio:4/3}#research .text{padding:48px clamp(20px,4vw,44px) 72px}}
-</style>
-<section id="research">
-  <div class="text rv">
-    
-    <h2>Concrete, from the inside</h2>
-    <p>Concrete is full of tiny pores, and cracks often start and spread where the cement paste is weakest. My doctoral research asks what happens when nanoparticles go into the mix.</p>
-    <p>I work on cement-based materials at Louisiana Tech, in Micro and Nanoscale Engineering. The aim is concrete with better mechanical strength, durability and service life.</p>
-    <p class="since">In progress since March 2024.</p>
+<section id="research" aria-label="Research">
+  <div class="hold">
+    <canvas id="story" role="img" aria-label="Animation of a polished concrete section. A hairline crack grows from the left until glowing silica nanoparticles fill the pores in its path and it stops."></canvas>
+    <div class="in steps">
+      <div class="step on"><h2>Concrete, from the inside</h2><p>Concrete is full of tiny pores, and cracks often start and spread where the cement paste is weakest.</p></div>
+      <div class="step"><h2>Then add nanoparticles</h2><p>My doctoral research asks what happens when nanoparticles go into the mix. I work on cement-based materials at Louisiana Tech, in Micro and Nanoscale Engineering.</p></div>
+      <div class="step"><h2>The aim: concrete that lasts</h2><p>The aim is concrete with better mechanical strength, durability and service life.</p><p class="since">In progress since March 2024.</p></div>
+    </div>
+    <p class="note">An illustration of the idea, not measured data.</p>
   </div>
-  <figure class="shot">
-    <img src="img/concrete.jpg" width="1600" height="900" alt="Polished section of concrete under a microscope, with stone aggregate, small pores and a hairline crack that stops where glowing nanoparticles pack the cement paste" loading="lazy">
-    <figcaption class="note">Illustration made with Gemini. It shows the idea, not measured data.</figcaption>
-  </figure>
 </section>
 
-<style>
-#papers .head{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:16px clamp(32px,6vw,96px);align-items:end}
-#papers h2{margin:0}#papers .head p{margin:0}
-#list{list-style:none;margin:0 0 40px;padding:0}
-.card h3 a{color:var(--navy);text-decoration:none;background:linear-gradient(var(--gold),var(--gold)) 0 100%/0 1px no-repeat;transition:background-size .35s}.card h3 a:hover,.card h3 a:focus-visible{background-size:100% 1px}
-.card time{display:block;font:400 clamp(30px,3vw,40px)/1 Newsreader,Georgia,serif;color:var(--goldink)}
-.card p{margin:0 0 12px}.who,.venue{font-size:15px;line-height:1.55;color:var(--soft)}.who b{color:var(--navy);font-weight:650}
-.pic{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px clamp(32px,5vw,80px);align-items:start;padding:clamp(56px,7vw,104px) 0}
-.pic+.pic{border-top:1px solid var(--rule)}
-.pic figure{margin:0}.pic figure img{display:block;width:100%;height:auto;background:#fff;padding:clamp(10px,1.4vw,20px)}.pic figcaption{margin-top:12px;font-size:14px}
-.pic:nth-child(even) figure{order:2}
-.pic h3{font-size:clamp(27px,2.9vw,40px);line-height:1.12;margin:18px 0 18px}
-.pic .find{font-size:19px;line-height:1.55;margin-bottom:20px}
-.row{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,7fr) minmax(0,3fr);gap:10px clamp(20px,3vw,44px);padding:36px 0;border-top:1px solid var(--rule)}
-.row h3{font-size:clamp(22px,2.1vw,27px)}
-.card summary{display:inline-flex;align-items:center;min-height:44px;font-weight:600;color:var(--slate);cursor:pointer;list-style:none;text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:1.5px;text-underline-offset:4px}.card summary::-webkit-details-marker{display:none}.card details p{font-size:16px;line-height:1.65;padding-top:4px}
-.go{display:flex;flex-wrap:wrap;align-items:center;gap:0 24px}.go a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
-.card button{min-height:44px;padding:0;background:none;border:0;color:var(--slate);font:600 inherit Archivo,sans-serif;font:600 17px Archivo,sans-serif;cursor:pointer;text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:1.5px;text-underline-offset:4px}.card button:hover{color:var(--navy)}
-@media(max-width:860px){#papers .head,.pic,.row{grid-template-columns:minmax(0,1fr)}.pic:nth-child(even) figure{order:0}}
-</style>
 <section id="papers"><div class="in">
-  <div class="head rv"><div><h2>Conference papers</h2></div>
+  <div class="sayto"><h2>Conference papers</h2>
   <p>My two 2026 papers ask how far machine learning results can be trusted: on photos of rice from real fields, and on patient data for stroke. The earlier three are about machines that see. I have rebuilt those as open projects you can <a href="lab.html">try in your browser</a>.</p></div>
   <ol id="list"></ol>
-  <p><a href="https://www.researchgate.net/profile/Md-Elias-Hossen/research">All of my work on ResearchGate</a></p>
+  <p class="all"><a href="https://www.researchgate.net/profile/Md-Elias-Hossen/research">All of my work on ResearchGate</a></p>
 </div></section>
 
-<style>
-#projects{background:var(--slate);color:#d8e0e7}
-#projects h2,#projects h3{color:var(--ivory)}
-.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,1.6vw,22px);margin-top:52px}
-.pcard{display:flex;flex-direction:column;overflow:hidden;color:#d8e0e7;text-decoration:none;background:var(--navy)}
-.pcard .pic-in{overflow:hidden;aspect-ratio:1/1}.pcard img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
-.pcard:hover{color:#fff}.pcard:hover img{transform:scale(1.04)}
-.pcard .say{padding:clamp(22px,2.2vw,30px)}.pcard h3{font-size:clamp(24px,2.2vw,30px);line-height:1.14}.pcard p{margin:0;font-size:16px;line-height:1.5}
-.pcard .do{display:inline-block;margin-top:16px;color:#d3bb8d;font-weight:600;text-decoration:underline;text-underline-offset:4px}
-#projects .note{color:#b8c4cf;margin-top:22px}
-@media(prefers-reduced-motion:reduce){.pcard img{transition:none}.pcard:hover img{transform:none}}
-@media(max-width:860px){.trio{grid-template-columns:minmax(0,1fr)}.pcard .pic-in{aspect-ratio:3/2}}
-</style>
-<section id="projects"><div class="in">
-  <div class="rv"><h2>Try them in your browser</h2>
-  <p>My three earlier papers each have an open version with its code on GitHub. The models run on your own device, so nothing you upload leaves it.</p></div>
-  <div class="trio">
-    <a class="pcard" href="lab.html#car"><div class="pic-in"><img style="object-position:14% 50%" src="try/car-cover.jpg" width="960" height="540" alt="" loading="lazy"></div><div class="say"><h3>Will the car stop in time?</h3><p>Set the speed, the road and the delay, then watch the car brake for a pedestrian.</p><span class="do">Drive the car</span></div></a>
-    <a class="pcard" href="lab.html#plates"><div class="pic-in"><img style="object-position:68% 50%" src="try/anpr-cover.jpg" width="960" height="540" alt="" loading="lazy"></div><div class="say"><h3>Read a Bangla number plate</h3><p>Pick a picture or make a plate, and two networks find it and read it.</p><span class="do">Read a plate</span></div></a>
-    <a class="pcard" href="lab.html#prints"><div class="pic-in"><img style="object-position:42% 50%" src="try/print-cover.jpg" width="960" height="540" alt="" loading="lazy"></div><div class="say"><h3>Catch a bad 3D print</h3><p>Show the camera a print and see whether the printer would stop.</p><span class="do">Check a print</span></div></a>
+<section id="projects" class="dark"><div class="in">
+  <h2>Try them in your browser</h2>
+  <p>My three earlier papers each have an open version with its code on GitHub. The models run on your own device, so nothing you upload leaves it.</p>
   </div>
-  <p class="note">Cover pictures are illustrations made with Gemini.</p>
+  <div class="demos">
+    <a class="demo" href="lab.html#car"><i><img src="try/car-cover.jpg" width="960" height="540" alt="" loading="lazy"></i><div><h3>Will the car stop in time?</h3><p>Set the speed, the road and the delay, then watch the car brake for a pedestrian.</p><span>Drive the car</span></div></a>
+    <a class="demo" href="lab.html#plates"><i><img src="try/anpr-cover.jpg" width="960" height="540" alt="" loading="lazy"></i><div><h3>Read a Bangla number plate</h3><p>Pick a picture or make a plate, and two networks find it and read it.</p><span>Read a plate</span></div></a>
+    <a class="demo" href="lab.html#prints"><i><img src="try/print-cover.jpg" width="960" height="540" alt="" loading="lazy"></i><div><h3>Catch a bad 3D print</h3><p>Show the camera a print and see whether the printer would stop.</p><span>Check a print</span></div></a>
+  </div>
+  <div class="in"><p class="note">Cover pictures are illustrations made with Gemini.</p></div>
+</section>
+
+<section id="industry"><div class="in">
+  <div class="split">
+    <div><h2>Finding wasted energy in factories</h2>
+      <p>As a graduate research assistant at Louisiana Tech’s Industrial Assessment Center, I visit industrial plants, collect operating data and recommend ways to cut energy and material waste.</p>
+      <p>I also serve as assessment lead, coordinating the team, assigning tasks and planning data collection, and as safety lead, making sure everyone knows the site’s safety requirements.</p>
+      <p class="since">March 2024 to present, Ruston, Louisiana.</p></div>
+    <figure><img class="melt" src="img/air-leak.webp" width="1248" height="832" alt="3D illustration of a factory corner: an air compressor, blue pipes with a small air leak at one joint, and a leak detector pointed at it" loading="lazy"><figcaption class="note">Illustration made with Gemini.</figcaption></figure>
+  </div>
+  <ul class="checks" aria-label="What I evaluate">
+    <li><b>Lighting</b>Lighting systems and occupancy controls</li>
+    <li><b>Leaks</b>Compressed air, inert gas and water lines</li>
+    <li><b>Buildings</b>Openings that let conditioned air escape</li>
+    <li><b>Scrap</b>Material lost in production</li>
+    <li><b>Equipment</b>How machines are run, and when they should be off</li>
+  </ul>
 </div></section>
 
-<style>
-.bench{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(40px,4.5vw,64px) clamp(24px,4vw,64px);margin-top:56px}
-.bench figure{margin:0}.bench figure:first-child{grid-row:span 2}
-.bench img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover}.bench figure:first-child img{aspect-ratio:4/5}
-.bench h3{margin:18px 0 6px}.bench figure:first-child h3{font-size:clamp(26px,2.6vw,36px)}.bench p{margin:0;font-size:16px;line-height:1.55;color:var(--soft)}
-#machines .note{margin-top:36px}
-@media(max-width:860px){.bench{grid-template-columns:minmax(0,1fr)}.bench figure:first-child img{aspect-ratio:1}}
-</style>
 <section id="machines"><div class="in">
-  <div class="rv"><h2>Machines I helped build</h2><p>In 2023 I was a mechanical engineer in research and development at Robo Tech Valley in Dhaka, Bangladesh.</p></div>
-  <div class="bench">
-    <figure><img src="img/exoskeleton.jpg" width="1024" height="768" alt="A hand exoskeleton prototype with linkages along each finger, small servo motors and a wrist camera, worn on a hand at a lab bench" loading="lazy"><figcaption><h3>Vision-guided hand exoskeleton</h3><p>Linkage geometry, finger-joint motion, alignment, stress evaluation and prototype design.</p></figcaption></figure>
-    <figure><img src="img/arm.jpg" width="1024" height="768" alt="A desktop robotic arm with aluminium links and a two-finger gripper picking up a small block" loading="lazy"><figcaption><h3>Multi-axis robotic arm and gripper</h3><p>Links, brackets, drive components and gripper assembly, plus stiffness and deflection testing.</p></figcaption></figure>
-    <figure><img src="img/robot.jpg" width="1024" height="768" alt="A four-wheeled mobile robot with an aluminium chassis and a lidar sensor on a lab floor" loading="lazy"><figcaption><h3>Autonomous mobile robot</h3><p>Chassis and drivetrain engineering: loads, torque, structural evaluation and prototype testing.</p></figcaption></figure>
+  <div><h2>Machines I helped build</h2><p>In 2023 I was a mechanical engineer in research and development at Robo Tech Valley in Dhaka, Bangladesh.</p>
   </div>
-  <p class="note">Illustrations made with Gemini, not photos of the actual prototypes.</p>
+  <div class="build"><figure class="pair"><img src="img/real-glove-open.webp" width="636" height="680" alt="The exoskeleton glove with its fingers open: orange fabric, black ribbed actuators along each finger and white valves at the wrist" loading="lazy"><img src="img/real-glove-closed.webp" width="521" height="690" alt="The same glove closed into a fist" loading="lazy"></figure><div><h3><span style="white-space:nowrap">Vision-guided</span> hand exoskeleton</h3><p>Linkage geometry, finger-joint motion, alignment, stress evaluation and prototype design.</p><p class="note"><a href="https://www.youtube.com/watch?v=REC4phBh6pU">Watch it move</a>. Pictures from the Robo Tech Valley video.</p></div></div>
+  <div class="build"><figure><img src="img/real-arm.webp" width="935" height="708" alt="A grey 3D-printed robotic arm holding a yellow robot wheel in its gripper" loading="lazy"></figure><div><h3>Multi-axis robotic arm and gripper</h3><p>Links, brackets, drive components and gripper assembly, plus stiffness and deflection testing.</p><p class="note"><a href="https://www.youtube.com/watch?v=p3fZkZ22LaU">Watch it move</a>. Picture from the Robo Tech Valley video.</p></div></div>
+  <div class="build"><img class="melt" src="img/rover.webp" width="1152" height="864" alt="3D illustration of a four-wheeled mobile robot with an open aluminium chassis and a lidar sensor" loading="lazy"><div><h3>Autonomous mobile robot</h3><p>Chassis and drivetrain engineering: loads, torque, structural evaluation and prototype testing.</p><p class="note">Illustration made with Gemini, not a photo of the prototype.</p></div></div>
 </div></section>
 
-<style>
-#industry{background:var(--mist);padding-top:0}
-#industry .shot{position:relative}#industry .shot img{height:min(74vh,720px);object-fit:cover;object-position:50% 40%}
-#industry .shot figcaption{position:absolute;right:0;bottom:0;margin:0;padding:10px 16px;background:var(--mist);max-width:none}
-#industry .in{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:44px clamp(32px,6vw,96px);padding-top:clamp(56px,7vw,104px)}
-#industry ul{align-self:start;list-style:none;margin:0;padding:0;border-bottom:1px solid #b9c3cc}
-#industry li{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:4px 20px;padding:16px 0;border-top:1px solid #b9c3cc;color:var(--soft)}
-#industry li b{font:500 20px/1.3 Newsreader,Georgia,serif;color:var(--navy)}
-@media(max-width:860px){#industry .in{grid-template-columns:minmax(0,1fr)}#industry .shot img{height:auto;aspect-ratio:4/3}}
-@media(max-width:480px){#industry li{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section id="industry">
-  <figure class="shot">
-    <img src="img/industry.jpg" width="1600" height="900" alt="An engineer in a hard hat, seen from behind, holds up a leak detector and a tablet in a factory at night" loading="lazy">
-    <figcaption class="note">Illustration made with Gemini.</figcaption>
-  </figure>
-<div class="in">
-  <div class="rv"><h2>Finding wasted energy in factories</h2>
-    <p>As a graduate research assistant at Louisiana Tech’s Industrial Assessment Center, I visit industrial plants, collect operating data and recommend ways to cut energy and material waste.</p>
-    <p>I also serve as assessment lead, coordinating the team, assigning tasks and planning data collection, and as safety lead, making sure everyone knows the site’s safety requirements.</p>
-    <p>March 2024 to present, Ruston, Louisiana.</p>
-  </div>
-  <div class="rv"><ul aria-label="What I evaluate">
-    <li><b>Lighting</b><span>Lighting systems and occupancy controls</span></li>
-    <li><b>Leaks</b><span>Compressed air, inert gas and water lines</span></li>
-    <li><b>Buildings</b><span>Openings that let conditioned air escape</span></li>
-    <li><b>Scrap</b><span>Material lost in production</span></li>
-    <li><b>Equipment</b><span>How machines are run, and when they should be off</span></li>
-  </ul></div>
-</div></section>
-
-<style>
-#cv .two{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:48px clamp(32px,6vw,88px);margin-top:36px}
-#cv .top{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px}
-#cv dl{margin:0}
-#cv dl div{display:grid;grid-template-columns:8.4em minmax(0,1fr);gap:4px 20px;padding:18px 0;border-top:1px solid var(--rule)}
-#cv dt{font-size:15px;line-height:1.6;color:var(--goldink);font-weight:600}
-#cv dd{margin:0}#cv dd p{margin:0;color:var(--soft)}#cv dd h3{font-size:21px}
-#cv .sub{font-size:28px;margin-bottom:14px}
-@media(max-width:860px){#cv .two{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:480px){#cv dl div{grid-template-columns:minmax(0,1fr)}}
-</style>
 <section id="cv"><div class="in">
-  <div class="top rv"><div><h2>Education and experience</h2></div><a class="btn ghost" href="https://nirobelias.github.io/Md_Elias_Hossen_Resume.pdf">Download CV</a></div>
-  <div class="two rv" id="background"><div>
-      <h3 class="sub">Education and work</h3>
-      <dl>
-        <div><dt>2024 to now</dt><dd><h3>Ph.D. student, Micro and Nanoscale Engineering</h3><p>Louisiana Tech University, Ruston, Louisiana</p></dd></div>
-        <div><dt>2024 to now</dt><dd><h3>Graduate research assistant</h3><p>Industrial Assessment Center, Louisiana Tech University</p></dd></div>
-        <div><dt>2023 to 2024</dt><dd><h3>Mechanical engineer, research and development</h3><p>Robo Tech Valley, Dhaka, Bangladesh</p></dd></div>
-        <div><dt>2021</dt><dd><h3>Industrial trainee</h3><p>Kodda 150 MW Power Plant, Gazipur, Bangladesh</p></dd></div>
-        <div><dt>2017 to 2022</dt><dd><h3>B.Sc. in Mechanical Engineering</h3><p>Rajshahi University of Engineering &amp; Technology (RUET), Bangladesh</p></dd></div>
-        <div><dt>2020 to 2022</dt><dd><h3>Project assistant, IoT-based security and surveillance system</h3><p>Supervised by Professor Dr. Md. Rokunuzzaman</p></dd></div>
-        <div><dt>2014 to 2016</dt><dd><h3>Higher Secondary Certificate, Science</h3><p>Cantonment College, Jashore, Bangladesh</p></dd></div>
-      </dl>
-    </div>
-    <div>
-      <h3 class="sub">Credentials</h3>
-      <dl>
-        <div><dt>EIT</dt><dd><h3>Engineer-in-Training</h3><p>Maryland Department of Labor</p></dd></div>
-        <div><dt>PE exam</dt><dd><h3>Passed, HVAC and Refrigeration</h3><p>NCEES. I am not yet a licensed P.E.</p></dd></div>
-        <div><dt>Data</dt><dd><h3>Google Data Analytics Professional Certificate</h3><p>Completed August 2023</p></dd></div>
-      </dl>
-      <h3 class="sub" style="margin-top:40px">Skills</h3>
-      <dl>
+  <div class="top"><h2>Education and experience</h2><a class="btn" href="https://nirobelias.github.io/Md_Elias_Hossen_Resume.pdf">Download CV</a></div>
+  <div class="two" id="background">
+    <div><h3>Education and work</h3><dl>
+        <div><dt>2024 to now</dt><dd><h4>Ph.D. student, Micro and Nanoscale Engineering</h4><p>Louisiana Tech University, Ruston, Louisiana</p></dd></div>
+        <div><dt>2024 to now</dt><dd><h4>Graduate research assistant</h4><p>Industrial Assessment Center, Louisiana Tech University</p></dd></div>
+        <div><dt>2023 to 2024</dt><dd><h4>Mechanical engineer, research and development</h4><p>Robo Tech Valley, Dhaka, Bangladesh</p></dd></div>
+        <div><dt>2021</dt><dd><h4>Industrial trainee</h4><p>Kodda 150 MW Power Plant, Gazipur, Bangladesh</p></dd></div>
+        <div><dt>2017 to 2022</dt><dd><h4>B.Sc. in Mechanical Engineering</h4><p>Rajshahi University of Engineering &amp; Technology (RUET), Bangladesh</p></dd></div>
+        <div><dt>2020 to 2022</dt><dd><h4>Project assistant, IoT-based security and surveillance system</h4><p>Supervised by Professor Dr. Md. Rokunuzzaman</p></dd></div>
+        <div><dt>2014 to 2016</dt><dd><h4>Higher Secondary Certificate, Science</h4><p>Cantonment College, Jashore, Bangladesh</p></dd></div>
+      </dl></div>
+    <div><h3>Credentials</h3><dl>
+        <div><dt>EIT</dt><dd><h4>Engineer-in-Training</h4><p>Maryland Department of Labor</p></dd></div>
+        <div><dt>PE exam</dt><dd><h4>Passed, HVAC and Refrigeration</h4><p>NCEES. I am not yet a licensed P.E.</p></dd></div>
+        <div><dt>Data</dt><dd><h4>Google Data Analytics Professional Certificate</h4><p>Completed August 2023</p></dd></div>
+      </dl><h3>Skills</h3><dl>
         <div><dt>Mechanical</dt><dd><p>Fusion 360, finite element analysis, robotics and mechanisms, prototyping and fabrication</p></dd></div>
         <div><dt>AI and data</dt><dd><p>Python, SQL, machine learning, deep learning, computer vision</p></dd></div>
         <div><dt>Materials</dt><dd><p>Materials research and testing, industrial energy assessments</p></dd></div>
         <div><dt>Reports</dt><dd><p>Adobe Illustrator, Microsoft Office</p></dd></div>
-      </dl>
-    </div>
+      </dl></div>
   </div>
 </div></section>
+</main>
 
-<style>
-footer{background:var(--navy);color:#c9d1da;padding:clamp(72px,9vw,120px) 0 40px}
-footer h2{color:var(--ivory)}
-footer a,footer a:hover{color:var(--ivory)}footer a:hover{text-decoration-thickness:3px}
-footer .big{font:400 clamp(26px,4.2vw,52px)/1.15 Newsreader,Georgia,serif;margin:18px 0 10px;max-width:none}
-footer .row{display:flex;flex-wrap:wrap;gap:4px 28px;margin-top:48px;padding-top:20px;border-top:1px solid rgba(182,154,103,.4)}
-footer .row a{display:inline-flex;align-items:center;min-height:44px}footer .row span{margin-left:auto;align-self:center}
-</style>
-<footer id="contact"><div class="in rv">
-  
-  <h2>Let’s work on something</h2>
+<footer id="contact"><div class="in">
+  <h2>Contact</h2>
   <p>I welcome collaboration on engineering research, advanced materials, mechanical design and industrial energy efficiency.</p>
-  <p class="big"><a href="mailto:meh099@latech.edu">meh099@latech.edu</a></p>
+  <p class="mail"><a href="mailto:meh099@latech.edu">meh099@latech.edu</a></p>
   <p>or <a href="mailto:eliashossennirob@gmail.com">eliashossennirob@gmail.com</a></p>
-  <div class="row"><a href="https://www.linkedin.com/in/eliashossen/">LinkedIn</a><a href="https://www.researchgate.net/profile/Md-Elias-Hossen">ResearchGate</a><a href="https://github.com/Nirobelias">GitHub</a><a href="https://dev.to/nirobelias">Dev.to</a><span>Ruston, Louisiana</span></div>
+  <div class="links"><a href="https://www.linkedin.com/in/eliashossen/">LinkedIn</a><a href="https://www.researchgate.net/profile/Md-Elias-Hossen">ResearchGate</a><a href="https://github.com/Nirobelias">GitHub</a><a href="https://dev.to/nirobelias">Dev.to</a><span>Ruston, Louisiana</span></div>
 </div></footer>
 
 <script>
 {
 document.documentElement.classList.add('js');
 const $=i=>document.getElementById(i), RG='https://www.researchgate.net/publication/';
-const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const papers=[
  {y:2026,t:"From Laboratory to Field: Improving Rice Disease Diagnosis with Attention-Consistent Vision Transformers",u:RG+"419904267_From_Laboratory_to_Field_Improving_Rice_Disease_Diagnosis_with_Attention-Consistent_Vision_Transformers",
   a:["Jannatul Ferdous Lopa", "Rabeya Khan", "Md Elias Hossen", "Md Farhan Sadik", "Ariq Arko", "Samin Yaser", "Apurbo Biswas", "A S M Ahsanul Sarkar Akib"],
   v:"13th International Conference on Informatics, Electronics & Vision (ICIEV) and 8th International Conference on Imaging, Vision & Pattern Recognition (IVPR), Kyushu Institute of Technology, Kitakyushu, Japan",
   d:"A model trained on lab photos of rice leaves reached only 31.58% accuracy on photos from real fields. Fine-tuning it on 1,210 field images raised that to about 83%.",
+  j:[["Accuracy on real field photos, trained on lab photos only","31.58%",.3158],["After fine-tuning on 1,210 field photos","About 83%",.83]],
   f:{s:"img/paper-rice.webp",w:906,h:668,alt:"Rice leaf photos with heatmaps showing where the model looks, on lab and field images",c:"Where the model looks: on the leaf in lab photos (middle), scattered in field photos (bottom)."},
   ab:"Rice disease classifiers are usually trained and tested on close-up leaf images taken under controlled conditions, yet they are meant to be used on smartphone photographs taken in the field. How much accuracy and explanation quality Vision Transformers (ViTs) lose under this lab-to-field shift has rarely been measured. We study this question on a benchmark built from a public lab-style dataset and a public field dataset that share three disease classes and a healthy class. A data-efficient image transformer (DeiT) trained on lab images reaches 87.60% accuracy on lab images but only 31.58% on field images, and the faithfulness of its attention explanations falls at the same time, with the insertion area under the curve (AUC) dropping from 0.82 to 0.49 on 200 images per domain. We propose an attention-consistency regularizer that asks the attention maps of a normal view and a field-like view of the same training image to agree; without any field image, it raises field accuracy to 36.22%, and an ablation shows that this gain comes mainly from mixing the two views rather than from the consistency term itself. Finetuning on 1,210 labeled field images brings field accuracy to about 83%, and the regularized model keeps more of its lab accuracy after finetuning. These results show that agricultural vision models should be evaluated on field images for both accuracy and explanation faithfulness, and that a small labeled field set closes most of the gap."},
  {y:2026,t:"Optimizing Stroke Risk Prediction: A Machine Learning Pipeline Combining ROS-Balanced Ensembles and XAI",u:RG+"419904266_Optimizing_Stroke_Risk_Prediction_A_Machine_Learning_Pipeline_Combining_ROS-Balanced_Ensembles_and_XAI",
@@ -329,8 +357,9 @@ const papers=[
 const names=a=>a.map(n=>/Elias/.test(n)?`<b>${n}</b>`:n).join(', ');
 $('list').innerHTML=papers.map((p,i)=>{
  const cite=`<button type="button" data-i="${i}">Copy citation</button>`, title=`<h3><a href="${p.u}">${p.t}</a></h3>`;
- return p.f?`<li class="card pic rv"><figure><img src="${p.f.s}" width="${p.f.w}" height="${p.f.h}" alt="${p.f.alt}" loading="lazy"><figcaption class="note">${p.f.c}</figcaption></figure><div><time>${p.y}</time>${title}<p class="find">${p.d}</p><p class="who">${names(p.a)}</p><p class="venue">${p.v}</p><details><summary>Read the abstract</summary><p>${p.ab}</p></details>${cite}</div></li>`
- :`<li class="card row rv"><time>${p.y}</time><div>${title}<p>${p.d}</p><p class="who">${names(p.a)}</p><p class="go"><a href="lab.html#${p.k[0]}">Try it</a><a href="https://github.com/Nirobelias/${p.k[1]}">Code</a>${cite}</p></div><p class="venue">${p.v}</p></li>`}).join('');
+ const rg=`<a href="${p.u}">ResearchGate</a>`,who=`<p class="who">${names(p.a)}</p><p class="venue">${p.v}</p>`;
+ return p.f?`<li class="card pic ${i?'b':'a'}">${p.j?`<dl class="jump">${p.j.map(q=>`<div><dt>${q[0]}</dt><dd style="--v:${q[2]}"><b>${q[1]}</b></dd></div>`).join('')}</dl>`:''}<div><time>${p.y}</time>${title}<p class="find">${p.d}</p>${who}<p class="go">${rg}${cite}</p><details><summary>Read the abstract</summary><p>${p.ab}</p></details></div><figure><img src="${p.f.s}" width="${p.f.w}" height="${p.f.h}" alt="${p.f.alt}" loading="lazy"><figcaption class="note">${p.f.c}</figcaption></figure></li>`
+ :`<li class="card"><time>${p.y}</time><div class="body">${title}<p>${p.d}</p>${who}<p class="go"><a href="lab.html#${p.k[0]}">Try it</a><a href="https://github.com/Nirobelias/${p.k[1]}">Code</a>${rg}${cite}</p></div></li>`}).join('');
 $('list').addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;const p=papers[b.dataset.i];
  try{await navigator.clipboard.writeText(`${p.a.join(', ')}. "${p.t}." ${p.v}, ${p.y}.`);b.textContent='Citation copied'}catch{b.textContent='Could not copy'}
  setTimeout(()=>b.textContent='Copy citation',2200)});
@@ -338,14 +367,54 @@ $('list').addEventListener('click',async e=>{const b=e.target.closest('button');
 const nav=document.querySelector('nav'),menu=nav.querySelector('.menu');
 menu.addEventListener('click',()=>{const o=nav.classList.toggle('open');menu.setAttribute('aria-expanded',o);menu.textContent=o?'Close':'Menu'});
 nav.querySelectorAll('ul a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.textContent='Menu'}));
-addEventListener('scroll',()=>nav.classList.toggle('lined',scrollY>8),{passive:true});
-/* reveal on scroll */
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('seen');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
-document.querySelectorAll('.rv').forEach(el=>calm?el.classList.add('seen'):io.observe(el));
+/* research story: scrolling grows a crack until nanoparticles pack the pores in its path */
+{
+const box=$('research'),cv=$('story'),g=cv.getContext('2d'),steps=[...box.querySelectorAll('.step')];
+const tell=!matchMedia('(prefers-reduced-motion: reduce)').matches;if(tell)box.classList.add('tell');
+const rnd=n=>()=>((n=(n*1664525+1013904223)>>>0)/4294967296);
+let W,H,back,crack,dots,glow,aim=0,at=-1,busy=0;
+function build(){
+ const d=Math.min(devicePixelRatio||1,1.75),b=cv.getBoundingClientRect();W=cv.width=Math.max(1,b.width*d|0);H=cv.height=Math.max(1,b.height*d|0);
+ const u=Math.max(W,H*1.5)/1500,r=rnd(21),tall=H>W;back=document.createElement('canvas');back.width=W;back.height=H;const c=back.getContext('2d');
+ c.fillStyle='#6f757b';c.fillRect(0,0,W,H);
+ const tones=['#8b9196','#5b6168','#9b9a94','#4b5158','#7d7a72','#a9adb0','#666c70'];
+ for(let i=0;i<620;i++){const x=r()*W,y=r()*H,s=(6+r()**3*105)*u,n=5+(r()*4|0),a=r()*6.28;c.beginPath();
+  for(let j=0;j<n;j++){const q=a+j/n*6.28+(r()-.5)*.6,z=s*(.62+r()*.42);c.lineTo(x+Math.cos(q)*z,y+Math.sin(q)*z)}
+  c.closePath();const t=c.createLinearGradient(x-s,y-s,x+s,y+s),k=tones[r()*tones.length|0];t.addColorStop(0,k);t.addColorStop(1,'#4a4f56');c.fillStyle=t;c.fill();c.strokeStyle='rgba(30,34,40,.4)';c.lineWidth=1.5*u;c.stroke()}
+ for(let i=0;i<5200;i++){c.fillStyle=r()<.5?'rgba(20,24,30,.28)':'rgba(235,238,242,.16)';const z=(.6+r()*1.7)*u;c.fillRect(r()*W,r()*H,z,z)}
+ for(let i=0;i<150;i++){const z=(2+r()**2*13)*u;c.fillStyle='rgba(14,17,23,.82)';c.beginPath();c.ellipse(r()*W,r()*H,z,z*(.7+r()*.3),r()*3,0,6.28);c.fill()}
+ const tx=W*(tall?.6:.71),ty=H*(tall?.27:.5);crack=[[-10,ty-H*.1]];
+ for(let x=0;x<tx;){x+=(9+r()*20)*u;const f=Math.min(1,x/tx);crack.push([x,ty-H*.1*(1-f)+(r()-.5)*26*u])}
+ dots=[];for(let i=0;i<620;i++){const a=r()*6.28,q=Math.sqrt(r())*150*u,far=(.5+r()*.7)*Math.max(W,H),b2=-1.2+r()*2.6;
+  dots.push({x:tx+30*u+Math.cos(a)*q,y:ty+Math.sin(a)*q*.86,sx:tx+Math.cos(b2)*far,sy:ty+Math.sin(b2)*far,t:.3+r()*.36,s:(2+r()**2*6)*u,w:(r()-.5)*180*u})}
+ const m=64;glow=document.createElement('canvas');glow.width=glow.height=m;const k=glow.getContext('2d'),z=k.createRadialGradient(m/2,m/2,0,m/2,m/2,m/2);
+ z.addColorStop(0,'#F2FDFF');z.addColorStop(.22,'#7FE8FF');z.addColorStop(.42,'rgba(60,190,255,.45)');z.addColorStop(1,'rgba(40,140,255,0)');k.fillStyle=z;k.fillRect(0,0,m,m)}
+function draw(p){
+ g.globalCompositeOperation='source-over';const z=1+p*.12;g.setTransform(z,0,0,z,-(z-1)*W*.7,-(z-1)*H*.45);g.drawImage(back,0,0);
+ const grow=Math.min(1,.12+p*1.55),n=grow*(crack.length-1),u=Math.max(W,H*1.5)/1500;g.lineJoin='round';
+ for(const [w,c] of [[9,'rgba(10,12,18,.35)'],[4.5,'#0a0d13']]){g.strokeStyle=c;g.lineWidth=w*u;g.beginPath();for(let i=0;i<=n;i++)g.lineTo(...crack[i]);const f=n%1,i=n|0;if(f&&crack[i+1])g.lineTo(crack[i][0]+(crack[i+1][0]-crack[i][0])*f,crack[i][1]+(crack[i+1][1]-crack[i][1])*f);g.stroke()}
+ g.globalCompositeOperation='lighter';
+ for(const d of dots){let e=Math.min(1,Math.max(0,(p-d.t+.3)/.3));if(!e)continue;e=1-(1-e)**3;const x=d.sx+(d.x-d.sx)*e,y=d.sy+(d.y-d.sy)*e+Math.sin(e*3.14)*d.w,s=d.s*(4.2-e*1.1);g.drawImage(glow,x-s/2,y-s/2,s,s)}
+ g.setTransform(1,0,0,1,0,0)}
+const read=()=>{const b=box.getBoundingClientRect();aim=tell?Math.min(1,Math.max(0,-(b.top-64)/(b.height-innerHeight))):1;
+ if(tell){const k=aim<.3?0:aim<.68?1:2;steps.forEach((s,i)=>s.classList.toggle('on',i===k))}
+ if(!busy&&b.top<innerHeight&&b.bottom>0)busy=requestAnimationFrame(run)};
+function run(){busy=0;if(at<0)at=aim;at+=(aim-at)*.16;if(Math.abs(aim-at)<.0008)at=aim;draw(at);if(at!==aim)busy=requestAnimationFrame(run)}
+build();draw(tell?0:1);read();addEventListener('scroll',read,{passive:true});
+let last=innerWidth;addEventListener('resize',()=>{if(innerWidth===last&&innerWidth<921)return;last=innerWidth;build();draw(at<0?0:at);read()});
+}
+/* the accuracy bars grow once, when they come into view */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('seen');io.disconnect()}}),{threshold:.4});io.observe(document.querySelector('.jump'));
+/* mark the section being read in the menu */
+const links=[...nav.querySelectorAll('ul a')],tops=links.map(a=>$(a.hash.slice(1)));
+let due=0;const mark=()=>{due=0;const line=innerHeight*.35;let on=-1;tops.forEach((s,i)=>{if(s.getBoundingClientRect().top<=line)on=i});
+ if(scrollY+innerHeight>=document.documentElement.scrollHeight-4)on=tops.length-1;
+ links.forEach((a,i)=>i===on?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))};
+addEventListener('scroll',()=>{due||=requestAnimationFrame(mark)},{passive:true});mark();
 }
 </script>
 <script type="module">
-import {mount} from './core3d.js?v=1';
+import {mount} from './core3d.js?v=2';
 mount(document.getElementById('core'),{still:matchMedia('(prefers-reduced-motion: reduce)').matches});
 </script>
 </body>

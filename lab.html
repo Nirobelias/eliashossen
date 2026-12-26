@@ -8,23 +8,22 @@
 <meta name="description" content="Three research projects you can try in your browser: a car that brakes for obstacles, a Bangla number plate reader and a 3D print defect finder.">
 <link rel="icon" href="favicon.png">
 <style>
-@font-face{font-family:Newsreader;src:url(newsreader.woff2) format('woff2');font-weight:200 800;font-display:swap}
 @font-face{font-family:Archivo;src:url(archivo.woff2) format('woff2');font-weight:100 900;font-stretch:62% 125%;font-display:swap}
 @font-face{font-family:'Hind Siliguri';src:url(try/hind-siliguri.woff2) format('woff2');font-weight:600;font-display:swap;unicode-range:U+0951-0952,U+0964-0965,U+0980-09FE,U+200C-200D,U+25CC}
-:root{color-scheme:light;--bg:#F7F6F2;--deep:#fff;--ink:#101C2C;--navy:#101C2C;--char:#20252B;--soft:#535d68;--line:#d9d6cc;--stone:#DCE3E8;--cobalt:#101C2C;--link:#253D50;--gold:#B69A67;--goldink:#7a6136;--yellow:#B69A67}
+:root{color-scheme:light;--bg:#FDFDFF;--deep:#fff;--ink:#0A1230;--navy:#0A1230;--char:#1E2732;--soft:#4F5B68;--line:#D3DAE0;--stone:#DDE6FF;--cobalt:#1D3BF2;--link:#1D3BF2;--gold:#FFD21F;--goldink:#1D3BF2;--yellow:#FFD21F}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:64px}
 body{margin:0;background:var(--bg);color:var(--char);font:17px/1.62 Archivo,"Hind Siliguri","Helvetica Neue",Arial,sans-serif;overflow-x:clip}
 h1,h2,h3,nav,button,.btn,label,select,input,output,.say{font-family:Archivo,"Hind Siliguri","Helvetica Neue",Arial,sans-serif}
-h1,h2{font:500 clamp(34px,4.6vw,56px)/1.04 Newsreader,Georgia,serif;font-optical-sizing:auto;letter-spacing:-.015em;color:var(--navy);margin:0 0 16px;text-wrap:balance}
-h3{font-family:Newsreader,Georgia,serif;font-weight:500;color:var(--navy)}
-p{margin:0 0 16px;max-width:66ch;color:var(--soft)}a{color:var(--link);text-decoration-color:var(--gold);text-decoration-thickness:1.5px;text-underline-offset:4px}
-:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+h1,h2{font:750 clamp(38px,5.6vw,76px)/1 Archivo,"Hind Siliguri",Arial,sans-serif;font-stretch:112%;letter-spacing:-.04em;color:var(--navy);margin:0 0 16px;text-wrap:balance}
+h3{font-weight:680;color:var(--navy)}
+p{margin:0 0 16px;max-width:66ch;color:var(--soft)}a{color:var(--link);text-decoration-thickness:1.5px;text-underline-offset:4px}
+:focus-visible{outline:3px solid var(--link);outline-offset:3px}
 .in{max-width:1240px;margin:auto;padding:0 clamp(18px,4vw,44px)}
 section{padding:clamp(48px,6vw,84px) 0}
 canvas,img{max-width:100%}
-button,.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 20px;border:0;border-radius:0;background:var(--cobalt);color:#F7F6F2;font-size:16px;font-weight:600;text-decoration:none;cursor:pointer}
-button:hover,.btn:hover{background:#253D50}
+button,.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 20px;border:0;border-radius:99px;background:var(--cobalt);color:#F7F6F2;font-size:16px;font-weight:600;text-decoration:none;cursor:pointer}
+button:hover,.btn:hover{background:#0A1230}
 button:disabled{opacity:.6;cursor:wait}
 select,input[type=text]{width:100%;min-height:44px;padding:8px 10px;border:1px solid #c8c4b8;border-radius:0;background:#fff;color:var(--char);font-size:16px}
 label{display:block;font-size:15px;font-weight:600}
@@ -45,10 +44,10 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
 <body>
 
 <style>
-nav{position:sticky;top:0;z-index:5;background:rgba(247,246,242,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:var(--char);border-bottom:1px solid var(--line)}
+nav{position:sticky;top:0;z-index:5;background:var(--cobalt);color:#fff}nav :focus-visible,#car :focus-visible,footer :focus-visible{outline-color:var(--yellow)}
 nav .in{display:flex;gap:4px 22px;align-items:center;min-height:56px;overflow-x:auto;scrollbar-width:none}
-nav a{flex:none;color:inherit;text-decoration:none;font-size:15px;font-weight:500;padding:11px 0}nav a:hover{color:var(--navy);text-decoration:underline;text-decoration-color:var(--gold)}
-nav a:first-child{color:var(--navy);font:600 20px/1 Newsreader,Georgia,serif;margin-right:auto;padding-right:16px}
+nav a{flex:none;color:inherit;text-decoration:none;font-size:15px;font-weight:500;padding:11px 0}nav a:hover{color:var(--yellow);text-decoration:underline;text-decoration-color:var(--gold)}
+nav a:first-child{color:#fff;font:650 17px/1 Archivo,sans-serif;margin-right:auto;padding-right:16px}@media(max-width:480px){html,body{overflow-x:clip}nav .in{flex-wrap:wrap}nav a:first-child{width:100%;margin:0;padding-bottom:0}nav .in{gap:0 18px}}
 #car{background:var(--navy);color:#e3e8ee;padding-top:clamp(30px,4vw,52px)}
 #car a{color:#F7F6F2}#car h1{color:#F7F6F2}#car p{color:#c9d1da}#car label{color:#F7F6F2}#car select{background:#182739;color:#F7F6F2;border-color:#3a4b5e}#car .intro figcaption{color:#aeb8c3}
 .stage{position:relative;margin:24px 0 0}
@@ -156,7 +155,7 @@ nav a:first-child{color:var(--navy);font:600 20px/1 Newsreader,Georgia,serif;mar
   <p class="src">Trained only on generated pictures. On realistic photos it cannot yet tell good prints from bad ones, so treat its answer as a guess. Based on <a href="https://www.researchgate.net/publication/417273188_Integrating_Artificial_Intelligence_and_IoT_in_Automation_of_a_Manufacturing_Device">our 2022 paper</a>. <a href="https://github.com/Nirobelias/print-defect-monitor">Get the code</a>, which connects to a printer through OctoPrint.</p>
 </div></section>
 
-<footer style="background:var(--navy);color:#c9d1da;padding:44px 0"><div class="in"><p style="margin:0">Your pictures stay on your device. Everything here runs in your browser. <a href="./" style="color:#F7F6F2">Back to my site</a></p></div></footer>
+<footer style="background:var(--navy);color:#c9d1da;padding:44px 0"><div class="in"><p style="margin:0;color:#d5dcf2">Your pictures stay on your device. Everything here runs in your browser. <a href="./" style="color:#F7F6F2">Back to my site</a></p></div></footer>
 <script>
 for (const [id, n] of [['plate', 6], ['print', 6]]) document.getElementById(id + '-samples').innerHTML = Array.from({ length: n }, (_, i) => `<button type="button" data-u="try/${id}-${i + 1}.jpg" aria-pressed="false" aria-label="${id === 'print' ? ['Good print', 'Under-extrusion', 'Layer shift', 'Blobs', 'Stringing', 'Drawn sample'][i] : 'Sample ' + (i + 1)}"><img src="try/${id}-${i + 1}.jpg" alt="" width="104" height="78" loading="lazy"></button>`).join('');
 </script>
